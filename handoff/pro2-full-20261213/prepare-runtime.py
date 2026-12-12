@@ -5,12 +5,20 @@ from pathlib import Path
 import shlex
 
 
+def write_relocated(path, content):
+    temporary=path.with_suffix(path.suffix+'.relocated')
+    temporary.write_text(content)
+    temporary.replace(path)
+
+
 def main():
     here=Path(__file__).resolve().parent
     p=argparse.ArgumentParser()
     p.add_argument('runtime',type=Path)
     p.add_argument('--config',type=Path,default=here/'config.local.sh')
     a=p.parse_args()
+    if a.config.exists():
+        raise SystemExit(f'Configuration already exists: {a.config}')
     root=a.runtime.resolve()
     assert (root/'.complete').is_file(), 'Runtime copy is incomplete'
     original=json.loads((root/'origin-prefixes.json').read_text())
@@ -31,14 +39,12 @@ def main():
     link.symlink_to(base/'bin/python')
     metadata=venv/'pyvenv.cfg'
     lines=metadata.read_text().splitlines()
-    metadata.write_text('\n'.join(f'home = {base}/bin' if line.startswith('home = ') else line
+    write_relocated(metadata, '\n'.join(f'home = {base}/bin' if line.startswith('home = ') else line
                                   for line in lines)+'\n')
     pth=venv/'lib/python3.11/site-packages/shared-pinned-dependencies.pth'
-    pth.write_text(str(base/'lib/python3.11/site-packages')+'\n')
+    write_relocated(pth, str(base/'lib/python3.11/site-packages')+'\n')
     block=(here/'config.example.sh').read_text().replace('RUNTIME_ROOT=/mnt/pyrua-pro2-runtime',
                                                         'RUNTIME_ROOT='+shlex.quote(str(root)))
-    if a.config.exists():
-        raise SystemExit(f'Configuration already exists: {a.config}')
     a.config.write_text(block)
     print('Wrote',a.config)
 

@@ -23,6 +23,16 @@ for key in ('PYRUA_PYTHON','PRO2_PYTHON','PI05_CHECKPOINT_PATH','SAM3_CHECKPOINT
             'PORTABLE_CODEX_NODE','PORTABLE_CODEX_ENTRY'):
     if not Path(os.environ[key]).exists():
         raise SystemExit('Missing dependency '+key)
+pi05=Path(os.environ['PI05_CHECKPOINT_PATH'])
+weights={
+    pi05/'model.safetensors':7473091464,
+    pi05/'metadata.pt':3236,
+    pi05/'physical-intelligence/libero/norm_stats.json':4507,
+    Path(os.environ['SAM3_CHECKPOINT_PATH']):3450062241,
+}
+for checkpoint,expected in weights.items():
+    if not checkpoint.is_file() or checkpoint.stat().st_size!=expected:
+        raise SystemExit(f'Missing or incomplete pinned checkpoint: {checkpoint}')
 for exe in ('bwrap','nvidia-smi'):
     if not shutil.which(exe):
         raise SystemExit('Missing program '+exe)

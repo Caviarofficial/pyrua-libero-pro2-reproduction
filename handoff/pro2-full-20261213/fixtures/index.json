@@ -1,0 +1,77 @@
+{
+  "S01": {
+    "row": "libero_spatial/t8/s142-i0/S01",
+    "actions": "S01.json",
+    "steps": 9
+  },
+  "S05": {
+    "row": "libero_spatial/t8/s142-i0/S05",
+    "actions": "S05.json",
+    "steps": 9
+  },
+  "S11": {
+    "row": "libero_spatial/t8/s142-i0/S11",
+    "actions": "S11.json",
+    "steps": 9
+  },
+  "S12": {
+    "row": "libero_spatial/t0/s142-i0/S12",
+    "actions": "S12.json",
+    "steps": 9
+  },
+  "S15": {
+    "row": "libero_spatial/t8/s142-i0/S15",
+    "actions": "S15.json",
+    "steps": 9
+  },
+  "S17": {
+    "row": "libero_spatial/t0/s142-i0/S17",
+    "actions": "S17.json",
+    "steps": 9
+  },
+  "S20": {
+    "row": "libero_spatial/t0/s142-i0/S20",
+    "actions": "S20.json",
+    "steps": 9
+  },
+  "S21": {
+    "row": "libero_spatial/t0/s142-i0/S21",
+    "actions": "S21.json",
+    "steps": 9
+  },
+  "D01": {
+    "row": "libero_spatial/t0/s142-i0/D01",
+    "actions": "D01.json",
+    "steps": 38
+  },
+  "D02": {
+    "row": "libero_object/t1/s142-i0/D02",
+    "actions": "D02.json",
+    "steps": 117
+  },
+  "D04": {
+    "row": "libero_object/t1/s142-i0/D04",
+    "actions": "D04.json",
+    "steps": 78
+  },
+  "D05": {
+    "row": "libero_spatial/t8/s142-i0/D05",
+    "actions": "D05.json",
+    "steps": 155
+  },
+  "D14": {
+    "row": "libero_object/t8/s142-i0/D14",
+    "actions": "D14.json",
+    "steps": 35
+  },
+  "D18": {
+    "row": "libero_object/t1/s142-i0/D18",
+    "actions": "D18.json",
+    "steps": 117
+  },
+  "D21": {
+    "row": "libero_spatial/t0/s142-i0/D21",
+    "actions": "D21.json",
+    "steps": 34
+  }
+}

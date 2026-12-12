@@ -49,7 +49,7 @@ def probe(manifest,row,actions,scratch):
                             if delta:
                                 differences.append([step,cam,*delta])
                     candidate.append(dict(data,sensors=read_sample(obs)))
-                if reply['terminated'] or reply['truncated']:
+                if reply.get('terminated') or reply.get('truncated'):
                     break
             if rgbd:
                 assert applied==official_actions and len(candidate)==len(official)

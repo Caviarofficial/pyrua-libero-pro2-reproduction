@@ -37,7 +37,7 @@ bash "$P/launch.sh" qualify "$P/全清单6752.json" "$PWD/qualify-core" --only l
 python3 "$P/merge_gates.py" "$PWD/qualify-core/merged.json" "$P/gate-all.json" "$PWD/qualify-core/gate.json"
 ```
 
-剩余机制给每种制作固定动作夹具，动态机制必须实际触发。使用 `launch.sh probe PLAN ROW_ID ACTIONS_JSON OUTPUT` 从官方 RGB 与候选 RGB-D 对读，随后按 `case-review.example.json` 逐项审查，调用 `register_reviewed.py PLAN MECHANICAL_REPORT CASE_REVIEW GATE` 写入证据，再用 `merge_gates.py` 合并。几何、时序或冻结语义的修复应限定在候选桥接中，修后重做同动作离线验证。`run_queue.py` 仅提交在该矩阵下具备证据的行。
+`fixtures/index.json` 附此前 15 个机制的可重放动作和对应任务。剩余机制逐种补固定动作夹具，动态机制必须实际触发。使用 `launch.sh probe PLAN ROW_ID ACTIONS_JSON OUTPUT` 从官方 RGB 与候选 RGB-D 对读，随后按 `case-review.example.json` 逐项审查，调用 `register_reviewed.py PLAN MECHANICAL_REPORT CASE_REVIEW GATE` 写入证据，再用 `merge_gates.py` 合并。几何、时序或冻结语义的修复应限定在候选桥接中，修后重做同动作离线验证。`run_queue.py` 仅提交在该矩阵下具备证据的行。
 
 ## 重新生成清单
 
