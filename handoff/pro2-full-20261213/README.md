@@ -45,6 +45,10 @@ python3 "$P/merge_gates.py" "$PWD/qualify-core/merged.json" "$P/gate-all.json" "
 
 上游冻结快照见 `frozen-source/`。PyRUA-Lean 和 RPent 各自的许可证仍位于相应子目录。LIBERO-Pro2.0 官方模拟器和场景资源由运行包或单独的官方安装提供。
 
-## 从 GitHub Release 组装运行包
+## 依赖来源
 
-用 `bash handoff/pro2-full-20261213/fetch-runtime.sh /path/to/runtime` 组装 Linux x86_64 运行包。需要 Python 3、curl、zstd、GNU tar 和足够磁盘空间。脚本从 GitHub Release 获取环境分卷和 SAM3，按固定版本从官方来源获取 LIBERO-Pro2.0、Pi0.5 和 tokenizer，SHA-256 校验后解包。官方资源可同时下载。Release 分卷持续上传时，未就绪的分卷会返回 404，已下载分卷可在下一次运行时复用。`.complete` 出现后按上面的目标机启动步骤执行。
+GitHub Release 提供迁移代码和配置。目标机可用已移交的本地运行环境，或从官方来源配齐依赖。
+
+- [LIBERO-Pro2.0 官方评测发布](https://huggingface.co/datasets/zhouxueyang/LIBERO-Pro2.0-Eval/tree/d1933228f8be59f5d8fa1d8e2e251b463dfb64bc)
+- [固定版 RLinf Pi0.5 权重](https://huggingface.co/RLinf/RLinf-Pi05-LIBERO-130-fullshot-SFT/tree/6222623f635769bfc73c9472e29fab9b7fd8e027)
+- [SAM3 官方权重](https://huggingface.co/facebook/sam3)
