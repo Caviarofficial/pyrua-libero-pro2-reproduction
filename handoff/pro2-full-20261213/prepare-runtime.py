@@ -1,6 +1,7 @@
 """Relocate copied Python interpreter links and write local launch configuration."""
 import argparse
 import json
+import os
 from pathlib import Path
 import shlex
 
@@ -29,14 +30,17 @@ def main():
         for item in current.rglob('*'):
             if item.is_symlink():
                 candidate=str(item.readlink())
-                if candidate.startswith(old+'/'):
-                    item.unlink()
-                    item.symlink_to(current/candidate[len(old)+1:])
+                for prefix in (old, str(current)):
+                    if candidate.startswith(prefix+'/'):
+                        destination=current/candidate[len(prefix)+1:]
+                        item.unlink()
+                        item.symlink_to(os.path.relpath(destination,item.parent))
+                        break
     venv=root/'formal-v2/venv'
     link=venv/'bin/python'
     assert link.is_symlink()
     link.unlink()
-    link.symlink_to(base/'bin/python')
+    link.symlink_to(os.path.relpath(base/'bin/python',link.parent))
     metadata=venv/'pyvenv.cfg'
     lines=metadata.read_text().splitlines()
     write_relocated(metadata, '\n'.join(f'home = {base}/bin' if line.startswith('home = ') else line
