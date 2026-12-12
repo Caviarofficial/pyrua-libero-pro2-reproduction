@@ -75,12 +75,15 @@ case "$mode" in
             fi
         }
         trap cleanup EXIT
-        for i in $(seq 1 60); do
+        for i in $(seq 1 "${PRO2_SERVER_START_TIMEOUT_S:-180}"); do
             if curl -fsS "$PYRUA_PRO2_URL/v1/tasks" -o "$service_out/catalog.json" 2>/dev/null; then break; fi
             kill -0 "$server_pid"
             sleep 1
         done
-        test -s "$service_out/catalog.json"
+        if [[ ! -s "$service_out/catalog.json" ]]; then
+            echo "Official service startup timed out. See $service_out/server.log" >&2
+            exit 1
+        fi
         if [[ "$mode" == server-smoke ]]; then
             "$PYRUA_PYTHON" "$here/server_smoke.py" "$@"
         elif [[ "$mode" == queue-preview ]]; then
