@@ -1,0 +1,47 @@
+"""Relocate copied Python interpreter links and write local launch configuration."""
+import argparse
+import json
+from pathlib import Path
+import shlex
+
+
+def main():
+    here=Path(__file__).resolve().parent
+    p=argparse.ArgumentParser()
+    p.add_argument('runtime',type=Path)
+    p.add_argument('--config',type=Path,default=here/'config.local.sh')
+    a=p.parse_args()
+    root=a.runtime.resolve()
+    assert (root/'.complete').is_file(), 'Runtime copy is incomplete'
+    original=json.loads((root/'origin-prefixes.json').read_text())
+    base=root/'repro/envs/probe-ubuntu22-py311'
+    simulator=root/'official/env'
+    # Only rewrites computed interpreter links and venv dependency lookup, outside the frozen source lock.
+    for current,old in ((base,original['py311']),(simulator,original['simulator'])):
+        for item in current.rglob('*'):
+            if item.is_symlink():
+                candidate=str(item.readlink())
+                if candidate.startswith(old+'/'):
+                    item.unlink()
+                    item.symlink_to(current/candidate[len(old)+1:])
+    venv=root/'formal-v2/venv'
+    link=venv/'bin/python'
+    assert link.is_symlink()
+    link.unlink()
+    link.symlink_to(base/'bin/python')
+    metadata=venv/'pyvenv.cfg'
+    lines=metadata.read_text().splitlines()
+    metadata.write_text('\n'.join(f'home = {base}/bin' if line.startswith('home = ') else line
+                                  for line in lines)+'\n')
+    pth=venv/'lib/python3.11/site-packages/shared-pinned-dependencies.pth'
+    pth.write_text(str(base/'lib/python3.11/site-packages')+'\n')
+    block=(here/'config.example.sh').read_text().replace('RUNTIME_ROOT=/mnt/pyrua-pro2-runtime',
+                                                        'RUNTIME_ROOT='+shlex.quote(str(root)))
+    if a.config.exists():
+        raise SystemExit(f'Configuration already exists: {a.config}')
+    a.config.write_text(block)
+    print('Wrote',a.config)
+
+
+if __name__=='__main__':
+    main()

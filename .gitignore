@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+config.local.sh
+results/
+qualify-*/
+auth.json
+.env

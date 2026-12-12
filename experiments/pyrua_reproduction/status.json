@@ -1,0 +1,181 @@
+{
+  "updated_at": "2026-12-11T20:39:20.310697+08:00",
+  "status": "formal_v2_complete",
+  "study_root": "/media/caviar/CB11C1184414F5E2/agentic robot/pyrua-reproduction-20261211",
+  "handles": {
+    "card": 36731,
+    "replay": 22298,
+    "model_probe": 75577,
+    "torch_import_trace": 46724,
+    "environment_probe": 3927,
+    "model_probe_ssd": 46546,
+    "card_attempt2": 16002,
+    "replay_attempt2": 31701,
+    "shared_services": 22531,
+    "smoke_B": 52590,
+    "smoke_A_attempt2": 63235,
+    "development_queue": 52715,
+    "scene_seed_qualification": 60093,
+    "smoke_B_seeded": 20226,
+    "seeded_A_queue": 77623,
+    "shared_services_resume": 90178,
+    "development_queue_resume": 75260,
+    "detached_service_owner_pid": 414498,
+    "detached_development_queue_pid": 467696
+  },
+  "completed": [
+    "Independent clean pinned PyRUA and RPent checkouts",
+    "environment.sh with existing weights and libraries",
+    "96-row development and holdout allocation saved before online results",
+    "CLI request with requested model name gpt-6-astra returned READY; backend identity unverified",
+    "Controlled missing-wrist backend probe reproduced silent omission, no physical actions, no natural-frequency claim.",
+    "preflight-card-attempt2 completed with card.json and two camera images; exact pinned RPent and PyRUA with historical RLinf",
+    "Initial scene visually inspected; smoke-B launcher written with explicit on-demand/pure/high settings.",
+    "SAM3 loaded and RPC listening on port 40985 for replay attempt2",
+    "RLinf LIBERO files verified equal to ab403fb after CRLF normalization",
+    "Fixed replay attempt3-shared: environment_success=true, 10 calls, 334 steps, 22.6s policy time",
+    "smoke-B live CLI issued python tool cells through PyRUA; no episode verdict yet. smoke-A launcher prepared with same three static guides in isolated empty memory.",
+    "B smoke environment_success=true, six cells, 401 simulation steps; raw usage saved",
+    "Isolated openai-codex 0.1.0b3 installed and A native SDK model loop started",
+    "Serial 48-row development runner written; queued behind active A smoke",
+    "Isolated RLinf copy seeds Python and NumPy before WorkerEnv construction; original vendor untouched. Two independent card runs launched for qualification.",
+    "Scene construction seed qualification PASS: both camera images pixel-exact across two independent boots. Seeded B smoke launched.",
+    "Seeded B environment_success=true, 4 cells, 263 actions. Seeded A/B initial camera images exact-match; serial development queued behind A completion.",
+    "Qualified seeded A/B smoke complete, both environment success; descriptive summary saved as smoke-paired-summary.json. Development row 00 running.",
+    "Cell/frame-conservation auditor written; fixed nested MCP envelope parsing. Synthetic image readback verified in ordinary and catalog Codex configurations. Two B audits have zero missing-wrist candidates.",
+    "Development descriptive CSV/JSON and dynamic cell audits created. First real missing-wrist boundary identified at object_swap task0 seed1 cell4; visual review marked grasp/support uncertain, no gain claim.",
+    "Resume: interrupted row preserved; development services and original dispatcher restarted. New paired analysis retains all four outcome cells and all/joint-success token costs separately. Four pairs complete at audit; two missing-wrist boundaries remain one task only.",
+    "Study-only seeded VLA wrapper prepared outside active cohort; 6 tests pass, explicit CUDA draws repeat after reset. Real-model HTTP qualification pending.",
+    "Usage receipt audit reconstructed tokens for 10 completed rows, all totals match; usage-bearing response count distinguished from cells and failed request attempts.",
+    "Mechanical wrist-image trigger now occurs in two tasks; only bottle task visibly informative, first task remains occluded. Candidate gate not passed.",
+    "Upstream 319-pass/2-skip test log copied from temporary setup to persistent study software-tests directory.",
+    "B11 exited normally with Linux wait status 0; terminal result and exact initial cameras verified. Reconciled its record before replacing stopped old dispatcher. Detached queue 431822 now executes remaining original allocation; 12/48 complete, 6 jointly successful pairs.",
+    "Captured real VLA observation in an independent env-only instance, no VLA/policy primitive calls; original development queue unaffected.",
+    "Seed/RPC qualification pipeline: 8 tests pass, including broken-reset rejection; real-model inference qualification remains pending.",
+    "Decoded first 12 episode videos; all frame counts valid and six B ledgers agree. Controlled upstream move_to probe proves steps_used is not exact action count.",
+    "Initial-input inventory across 14 episodes: A has zero typed initial images, B has two; recorded complete-workflow comparison limitation, no Python-only causal claim.",
+    "Pre-holdout order audit found BC16/CB8. Preserved original allocation, froze order-only balanced amendment BC12/CB12 with unchanged 24 instances and per-suite/task balance, before any holdout dispatch.",
+    "Prepared masked review exporter with full-batch gate and separate source/verdict mapping; it correctly refuses partial-batch selection.",
+    "A15 CLI exit1 reviewed: retryable TLS warning recovered, final SDK turn completed and task ended; original exit retained with warning, no rerun. Pair initial images verified, row retained. Queue resumed detached at PID467696; 16/48 completed.",
+    "Added complete-ledger pick timing coverage: 10 picks across first nine B rows, seven already return wrist, three absent, none followed by another motion within same cell.",
+    "Corrected image count audit: event previews clipped around 1MiB, seven preview/actual differences. Full preserved rollout typed inputs decode correctly and names match; no camera-delivery defect from these differences.",
+    "Persisted study-owned complete rollouts under rollout-evidence; 20 audited PNG artifact reads have zero natural failures. Controlled missing-image probe remains diagnostic only.",
+    "Generated evidence-backed interim reproduction card: pinned commits rechecked, software/smoke evidence, paired outcomes/costs and explicit source/model/prompt/RNG/budget limitations. Card does not claim phase or goal completion.",
+    "Added saved primitive-trace sampling caps, chunk use and heuristic-negative counts; heuristic flags are not physical failure labels.",
+    "Audited actual initial prompts: 11 A rows include seed0 task recipes and mug-specific <=8 chunk hint, 11 B rows expose typical20 hint without native recipe section. Both callable defaults24. Recorded complete-workflow limitation rather than pure interface-effect/zero-task-knowledge claim.",
+    "Expanded mechanical coverage denominator to all completed B episodes, including no-pick/contact tasks, and first-candidate-per-episode for proposed once-only intervention. B24 middle-drawer episode succeeded after 2029 recorded frames and 17 tool turns; no pick-trigger opportunity."
+  ],
+  "observed": [
+    "Cold shared-library imports waiting on external-disk I/O; processes verified live",
+    "Default custom Responses endpoint localhost:15721 refused connection; isolated official-auth Codex probe is live",
+    "First env boot failed because installed newer RLinf lacks rlinf.envs.libero; environment now pins local historical ab403fb and explicitly places it first on PYTHONPATH.",
+    "First replay child services explicitly terminated after verifying this dependency mismatch.",
+    "Model identity correction: CLI argument and successful response do not establish actual backend model. Online rows must record requested model and backend identity separately.",
+    "Historical RLinf checkout has stale Windows worktree metadata. Recorded LIBERO file hashes; provenance remains approximate until matched to clean commit.",
+    "VLA PID 292048 verified alive, /proc FD shows transformers model/tokenizer discovery on external filesystem. SAM3 PID 292049 ready; replay parent still live.",
+    "Replay attempt2 terminal boot_error with zero actions, Pi05 CUDA OOM while SAM3 occupied 3.77GiB. Added optional RPENT_SAM3_DEVICE=cpu compatibility patch in isolated RPent; same configuration planned for A/B/C.",
+    "A/B initial scene audit failed: stove fixture differs despite matching robot proprioception; agentview mean pixel delta 1.196, wrist 3.414. Native RLinf calls WorkerEnv before env.seed. Development queue PID 308298 explicitly terminated before dispatch. Smoke rows diagnostic only until initialization fixed.",
+    "Development dispatcher was held during image-channel diagnosis and resumed after successful vision probes; no policy or transport patch required.",
+    "Resume audit: 8 development rows finished, row 08 interrupted before result; all study processes absent. Preserved interrupted artifacts and memory separately; restarting services and original remaining allocation.",
+    "Shared-services tool session 90178 terminal exit 143; logs preserved. Detached replacement owner 414498 confirmed listening on both ports. Queue 377147 resumed; B11 retains original attempt, startup delay flagged.",
+    "Old development tool session 75260 no longer authoritative after deliberate safe-boundary handoff. Poll detached queue PID 431822 and study output/owner files."
+  ],
+  "pending": [
+    "Finish 48-row development matrix and inspect per-pair initial camera checks",
+    "Failure audit and candidate coverage gate",
+    "Minimal patch and heldout validation",
+    "Final evidence/report/video audit",
+    "Qualify shared VLA RNG/session behavior before heldout; current development does not use matched policy noise. See policy-state-audit.json."
+  ],
+  "progress": {
+    "development_completed": 25,
+    "development_planned": 48,
+    "completed_pairs": 12,
+    "paired_outcomes": {
+      "A+B+": 12
+    },
+    "holdout_started": false,
+    "candidate_patch_selected": false
+  },
+  "restart_policy": "User authorized final audit implementation and full local cohort. Release v2 batch only after real A/B acceptance passes.",
+  "legacy_queue_status": "stopped_by_user_do_not_restart",
+  "formal": {
+    "root": "/media/caviar/CB11C1184414F5E2/agentic robot/pyrua-reproduction-20261211/formal-v1",
+    "stage": "development_48_episodes",
+    "batch_gate_passed": true,
+    "handles": {
+      "vla": 35673,
+      "sam3": 49109,
+      "smoke_A": 51749
+    },
+    "report": "formal-v1/acceptance-report.json",
+    "old_diagnostic_smoke": "smoke-A-t7-s2 invalidated; preserve all evidence",
+    "batch_owner": {
+      "pid": 670839,
+      "command": [
+        "/media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/envs/probe-ubuntu22-py311/bin/python",
+        "/home/caviar/agentic robot/experiments/pyrua_reproduction/run_formal_batch.py"
+      ],
+      "started_unix": 1796966366.5993445,
+      "ownership": "Detached process session, stdin=/dev/null; no chat or PTY dependency",
+      "cohort": "8 tasks x 3 seeds x A/B = 48 episodes",
+      "acceptance": "/media/caviar/CB11C1184414F5E2/agentic robot/pyrua-reproduction-20261211/formal-v1/acceptance-report.json"
+    },
+    "durable_services": {
+      "old_service_shutdown": {
+        "vla": {
+          "ok": true
+        },
+        "sam3": {
+          "ok": true
+        }
+      },
+      "pid": {
+        "vla": 664921,
+        "sam3": 664922
+      },
+      "commands": {
+        "vla": [
+          "/media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/envs/probe-ubuntu22-py311/bin/python",
+          "/home/caviar/agentic robot/experiments/pyrua_reproduction/seeded_vla_server.py",
+          "--port",
+          "19785"
+        ],
+        "sam3": [
+          "/media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/envs/probe-ubuntu22-py311/bin/python",
+          "/media/caviar/CB11C1184414F5E2/agentic robot/pyrua-reproduction-20261211/formal-v1/rpent/rpent/robots/components/sam3_server.py",
+          "--transport",
+          "http",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "19786"
+        ]
+      },
+      "started_unix": 1796966226.4786665,
+      "ownership": "Detached process sessions, stdin=/dev/null; no chat or PTY dependency",
+      "ready_unix": 1796966257.5035584
+    },
+    "current_status": "stopped_for_technical_review",
+    "completed_episodes": 35,
+    "planned_episodes": 48,
+    "audit_report": "/home/caviar/agentic robot/reports/pyrua-author-protocol-20261211/final-conformance-audit.json",
+    "attempt_36_note": "Physical success; finish completed. 21 forwarded attempts, 20 complete receipts; URLError on post-success request. Specific transport cause unknown. Preserve physical verdict and incomplete protocol/cost status separately."
+  },
+  "formal_v2": {
+    "root": "/media/caviar/CB11C1184414F5E2/agentic robot/pyrua-reproduction-20261211/formal-v2",
+    "status": "complete",
+    "planned_episodes": 48,
+    "completed_episodes": 48,
+    "real_pair_passed": true,
+    "old_v1_immutable": true,
+    "owner_pid": 1249864,
+    "configuration_frozen": true,
+    "current": {},
+    "audit_passed": true,
+    "owner_exited": true
+  },
+  "audit_passed": true,
+  "final_report": "/home/caviar/agentic robot/reports/pyrua-formal-v2-20261211/复现完成报告.md",
+  "analysis_report": "/home/caviar/agentic robot/reports/pyrua-formal-v2-20261211/失败与代价分析及补强计划.md"
+}

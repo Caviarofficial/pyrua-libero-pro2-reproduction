@@ -1,0 +1,692 @@
+{
+  "created_at": "2026-12-11T10:43:48.793288+08:00",
+  "status": "frozen_before_online_results",
+  "pyrua_sha": "81ed245d57cf446d68714ff5f59b33ed20d05acd",
+  "rpent_sha": "886b3b274d3dd30bbc15615ea512d65ae90bc8b3",
+  "allocation_seed": 20261211,
+  "development_exposure": "Existing local research has used LIBERO tasks; no unseen-task claim for development. Audit semantic overlap before holdout dispatch.",
+  "smoke": {
+    "suite": "libero_spatial_swap",
+    "task": 7,
+    "seed": 2,
+    "arms": [
+      "A",
+      "B"
+    ]
+  },
+  "rows": [
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_spatial_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_goal_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 4,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 1,
+      "arm": "C"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "holdout",
+      "suite": "libero_10_swap",
+      "task": 6,
+      "seed": 2,
+      "arm": "C"
+    }
+  ],
+  "candidate_C_gate": "At least two distinct development tasks with a timely observable missing wrist-view opportunity; holdout C dispatch depends on this gate."
+}

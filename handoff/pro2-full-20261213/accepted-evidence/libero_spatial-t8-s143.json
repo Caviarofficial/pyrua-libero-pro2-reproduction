@@ -1,0 +1,72 @@
+{
+  "verified_rows": [
+    {
+      "id": "libero_spatial/t8/s143-i1/D07",
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "native_error_m": 2.2887833992611187e-16,
+      "trigger_step": 37,
+      "resumed_at": null,
+      "max_steps": 220,
+      "bddl_sha256": "479c31f61b99351e9b14a3c4f37042f9906209341b174c59bceb3fcc9a9a2f00"
+    },
+    {
+      "id": "libero_spatial/t8/s143-i1/BASE",
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "native_error_m": 1.2412670766236366e-16,
+      "trigger_step": null,
+      "resumed_at": null,
+      "max_steps": 220,
+      "bddl_sha256": "8586815686de8e34f5c9324f04486204e345dafe8c7d44ed5b9ef23b2cc1461b"
+    },
+    {
+      "id": "libero_spatial/t8/s143-i1/D10",
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "native_error_m": 1.2417518519112547e-16,
+      "trigger_step": 37,
+      "resumed_at": 62,
+      "max_steps": 220,
+      "bddl_sha256": "77f49241d172bcdaa177b8f7829ea09a4e76fe148706cfebf43427167723b35c"
+    }
+  ],
+  "host": {
+    "passed": true,
+    "snapshots": [
+      {
+        "snapshot": "D07-000.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D07-038.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00027053843468394234
+      },
+      {
+        "snapshot": "BASE-000.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "BASE-020.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D10-037.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D10-038.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D10-062.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      }
+    ]
+  },
+  "source_sha256": "990876b404dc45d83ea4992653dbcd02f1fc4b4df946c51af4c8ba5198bfa7c2"
+}

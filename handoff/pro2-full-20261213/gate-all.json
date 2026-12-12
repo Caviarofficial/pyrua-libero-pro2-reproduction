@@ -1,0 +1,240 @@
+{
+  "plan_sha256": "820f2973fc3d6af27f0c33f793b03742793db075f7537f498b67efbe2bc94d87",
+  "manifest_sha256": "71a6e4e25a2a4a162844d77136e7bff8e6f69c839d2d8194620c4afeabde2bba",
+  "rows": {
+    "libero_goal/t3/s142-i0/D07": {
+      "initial_state": "24b785d04b53654e38c5a5f633233ace059c0bae697b9ff913db2ecebeeed2ef",
+      "evidence": "accepted-evidence/libero_goal-t3-s142.json",
+      "evidence_sha256": "71190f7cc7441997a71531582169d8257ffe4325b305b54ecfda5136ad571a17",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t3/s142-i0/D10": {
+      "initial_state": "24b785d04b53654e38c5a5f633233ace059c0bae697b9ff913db2ecebeeed2ef",
+      "evidence": "accepted-evidence/libero_goal-t3-s142.json",
+      "evidence_sha256": "71190f7cc7441997a71531582169d8257ffe4325b305b54ecfda5136ad571a17",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t3/s142-i0/BASE": {
+      "initial_state": "24b785d04b53654e38c5a5f633233ace059c0bae697b9ff913db2ecebeeed2ef",
+      "evidence": "accepted-evidence/libero_goal-t3-s142.json",
+      "evidence_sha256": "71190f7cc7441997a71531582169d8257ffe4325b305b54ecfda5136ad571a17",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t3/s143-i1/D07": {
+      "initial_state": "740ac51cc0c228ba98b1bbfe5537fbe6a327e916ee12833063f60d76ca30f67c",
+      "evidence": "accepted-evidence/libero_goal-t3-s143.json",
+      "evidence_sha256": "423699269dacbe0c5e11e6f2c708b09adac57b9ec80fcd2bd4c48f1070c81212",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t3/s143-i1/BASE": {
+      "initial_state": "740ac51cc0c228ba98b1bbfe5537fbe6a327e916ee12833063f60d76ca30f67c",
+      "evidence": "accepted-evidence/libero_goal-t3-s143.json",
+      "evidence_sha256": "423699269dacbe0c5e11e6f2c708b09adac57b9ec80fcd2bd4c48f1070c81212",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t3/s143-i1/D10": {
+      "initial_state": "740ac51cc0c228ba98b1bbfe5537fbe6a327e916ee12833063f60d76ca30f67c",
+      "evidence": "accepted-evidence/libero_goal-t3-s143.json",
+      "evidence_sha256": "423699269dacbe0c5e11e6f2c708b09adac57b9ec80fcd2bd4c48f1070c81212",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s142-i0/D10": {
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "evidence": "accepted-evidence/libero_goal-t6-s142.json",
+      "evidence_sha256": "c841f1f59c1b58bc74d6a9279ebdb8fe97b9352c77edbb236e42062fab4bf576",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s142-i0/BASE": {
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "evidence": "accepted-evidence/libero_goal-t6-s142.json",
+      "evidence_sha256": "c841f1f59c1b58bc74d6a9279ebdb8fe97b9352c77edbb236e42062fab4bf576",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s142-i0/D07": {
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "evidence": "accepted-evidence/libero_goal-t6-s142.json",
+      "evidence_sha256": "c841f1f59c1b58bc74d6a9279ebdb8fe97b9352c77edbb236e42062fab4bf576",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s143-i1/D10": {
+      "initial_state": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+      "evidence": "accepted-evidence/libero_goal-t6-s143.json",
+      "evidence_sha256": "fb69ec7dd11b2c293416a8d55ad9de59b868486448f8bbc8a1913d82d2fd9bcf",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s143-i1/BASE": {
+      "initial_state": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+      "evidence": "accepted-evidence/libero_goal-t6-s143.json",
+      "evidence_sha256": "fb69ec7dd11b2c293416a8d55ad9de59b868486448f8bbc8a1913d82d2fd9bcf",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_goal/t6/s143-i1/D07": {
+      "initial_state": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+      "evidence": "accepted-evidence/libero_goal-t6-s143.json",
+      "evidence_sha256": "fb69ec7dd11b2c293416a8d55ad9de59b868486448f8bbc8a1913d82d2fd9bcf",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s142-i0/D10": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "accepted-evidence/libero_object-t1-s142.json",
+      "evidence_sha256": "afe93174cc9bdc8cef82c5c70053afc1a97c02aad05647cc32d45adf03f3134e",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s142-i0/D07": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "accepted-evidence/libero_object-t1-s142.json",
+      "evidence_sha256": "afe93174cc9bdc8cef82c5c70053afc1a97c02aad05647cc32d45adf03f3134e",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s142-i0/BASE": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "accepted-evidence/libero_object-t1-s142.json",
+      "evidence_sha256": "afe93174cc9bdc8cef82c5c70053afc1a97c02aad05647cc32d45adf03f3134e",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s143-i1/D10": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "accepted-evidence/libero_object-t1-s143.json",
+      "evidence_sha256": "8610a5acdd88ffd0d5a7ef92677273ad772dd918491741bedaa78e9e439ccdbc",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s143-i1/D07": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "accepted-evidence/libero_object-t1-s143.json",
+      "evidence_sha256": "8610a5acdd88ffd0d5a7ef92677273ad772dd918491741bedaa78e9e439ccdbc",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s143-i1/BASE": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "accepted-evidence/libero_object-t1-s143.json",
+      "evidence_sha256": "8610a5acdd88ffd0d5a7ef92677273ad772dd918491741bedaa78e9e439ccdbc",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s142-i0/D07": {
+      "initial_state": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+      "evidence": "accepted-evidence/libero_object-t8-s142.json",
+      "evidence_sha256": "f43e0e87d3f1973d9d7c7349dcd88f5c2f79b1dd8e7fd791b25dd24b0c131dc5",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s142-i0/BASE": {
+      "initial_state": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+      "evidence": "accepted-evidence/libero_object-t8-s142.json",
+      "evidence_sha256": "f43e0e87d3f1973d9d7c7349dcd88f5c2f79b1dd8e7fd791b25dd24b0c131dc5",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s142-i0/D10": {
+      "initial_state": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+      "evidence": "accepted-evidence/libero_object-t8-s142.json",
+      "evidence_sha256": "f43e0e87d3f1973d9d7c7349dcd88f5c2f79b1dd8e7fd791b25dd24b0c131dc5",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s143-i1/D07": {
+      "initial_state": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+      "evidence": "accepted-evidence/libero_object-t8-s143.json",
+      "evidence_sha256": "e8af04e2247cbed2b0cf49e591897a3d22e3d5222ce214dc767be27e6227080b",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s143-i1/D10": {
+      "initial_state": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+      "evidence": "accepted-evidence/libero_object-t8-s143.json",
+      "evidence_sha256": "e8af04e2247cbed2b0cf49e591897a3d22e3d5222ce214dc767be27e6227080b",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t8/s143-i1/BASE": {
+      "initial_state": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+      "evidence": "accepted-evidence/libero_object-t8-s143.json",
+      "evidence_sha256": "e8af04e2247cbed2b0cf49e591897a3d22e3d5222ce214dc767be27e6227080b",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s142-i0/BASE": {
+      "initial_state": "aeb6dc3368c7a776f44e9a21d5db8db5a5ffbe8fc821006d40f6f3ae9b12093e",
+      "evidence": "accepted-evidence/libero_spatial-t0-s142.json",
+      "evidence_sha256": "41536abe557a688619c7dbf99701d7fd77e3b69ed4e17e5d6a5055acb6cb7487",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s142-i0/D10": {
+      "initial_state": "aeb6dc3368c7a776f44e9a21d5db8db5a5ffbe8fc821006d40f6f3ae9b12093e",
+      "evidence": "accepted-evidence/libero_spatial-t0-s142.json",
+      "evidence_sha256": "41536abe557a688619c7dbf99701d7fd77e3b69ed4e17e5d6a5055acb6cb7487",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s142-i0/D07": {
+      "initial_state": "aeb6dc3368c7a776f44e9a21d5db8db5a5ffbe8fc821006d40f6f3ae9b12093e",
+      "evidence": "accepted-evidence/libero_spatial-t0-s142.json",
+      "evidence_sha256": "41536abe557a688619c7dbf99701d7fd77e3b69ed4e17e5d6a5055acb6cb7487",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s143-i1/BASE": {
+      "initial_state": "0af5b0cd3defb06edbde77ffd76543a53061e600f92baef5cba9c50e812d99f5",
+      "evidence": "accepted-evidence/libero_spatial-t0-s143.json",
+      "evidence_sha256": "e10095b807e060ba7d194ade5f5af8c5556de5b2ffc4716dae4969ccbe32d688",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s143-i1/D10": {
+      "initial_state": "0af5b0cd3defb06edbde77ffd76543a53061e600f92baef5cba9c50e812d99f5",
+      "evidence": "accepted-evidence/libero_spatial-t0-s143.json",
+      "evidence_sha256": "e10095b807e060ba7d194ade5f5af8c5556de5b2ffc4716dae4969ccbe32d688",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t0/s143-i1/D07": {
+      "initial_state": "0af5b0cd3defb06edbde77ffd76543a53061e600f92baef5cba9c50e812d99f5",
+      "evidence": "accepted-evidence/libero_spatial-t0-s143.json",
+      "evidence_sha256": "e10095b807e060ba7d194ade5f5af8c5556de5b2ffc4716dae4969ccbe32d688",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s142-i0/BASE": {
+      "initial_state": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+      "evidence": "accepted-evidence/libero_spatial-t8-s142.json",
+      "evidence_sha256": "e3f3da0f420bf2179520632b3071b6de858763c26e092590088a55cdbe52b284",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s142-i0/D07": {
+      "initial_state": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+      "evidence": "accepted-evidence/libero_spatial-t8-s142.json",
+      "evidence_sha256": "e3f3da0f420bf2179520632b3071b6de858763c26e092590088a55cdbe52b284",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s142-i0/D10": {
+      "initial_state": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+      "evidence": "accepted-evidence/libero_spatial-t8-s142.json",
+      "evidence_sha256": "e3f3da0f420bf2179520632b3071b6de858763c26e092590088a55cdbe52b284",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s143-i1/D07": {
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "evidence": "accepted-evidence/libero_spatial-t8-s143.json",
+      "evidence_sha256": "d1bfe7f8958268705f4ed47cd8dec3391ecd7ffe7b8d727b74f8012e48b52f93",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s143-i1/BASE": {
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "evidence": "accepted-evidence/libero_spatial-t8-s143.json",
+      "evidence_sha256": "d1bfe7f8958268705f4ed47cd8dec3391ecd7ffe7b8d727b74f8012e48b52f93",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_spatial/t8/s143-i1/D10": {
+      "initial_state": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+      "evidence": "accepted-evidence/libero_spatial-t8-s143.json",
+      "evidence_sha256": "d1bfe7f8958268705f4ed47cd8dec3391ecd7ffe7b8d727b74f8012e48b52f93",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s144-i2/D07": {
+      "initial_state": "bc128a536af5edfc84c3d92c5b73830e4676bfafc34af419e64c9480a52a1288",
+      "evidence": "accepted-evidence/libero_object-1-144.json",
+      "evidence_sha256": "dda9b4065a7ebba886ee7162d3c706927a694442e95055e1124e8219707dd111",
+      "scope": "same-action-verified"
+    },
+    "libero_object/t1/s144-i2/D10": {
+      "initial_state": "bc128a536af5edfc84c3d92c5b73830e4676bfafc34af419e64c9480a52a1288",
+      "evidence": "accepted-evidence/libero_object-1-144.json",
+      "evidence_sha256": "dda9b4065a7ebba886ee7162d3c706927a694442e95055e1124e8219707dd111",
+      "scope": "same-action-verified"
+    },
+    "libero_object/t1/s144-i2/BASE": {
+      "initial_state": "bc128a536af5edfc84c3d92c5b73830e4676bfafc34af419e64c9480a52a1288",
+      "evidence": "accepted-evidence/libero_object-1-144.json",
+      "evidence_sha256": "dda9b4065a7ebba886ee7162d3c706927a694442e95055e1124e8219707dd111",
+      "scope": "same-action-verified"
+    }
+  }
+}

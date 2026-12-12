@@ -1,0 +1,13 @@
+{
+  "kind": "injected_backend_failure",
+  "requested_camera": "wrist",
+  "received_images": 0,
+  "feedback": {
+    "cell": 1,
+    "stdout": "",
+    "stderr": "",
+    "elapsed_s": 0.0
+  },
+  "environment_actions": 0,
+  "interpretation": "Controlled interface diagnostic only; natural frequency requires online episodes."
+}

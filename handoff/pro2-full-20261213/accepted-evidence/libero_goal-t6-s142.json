@@ -1,0 +1,72 @@
+{
+  "verified_rows": [
+    {
+      "id": "libero_goal/t6/s142-i0/D10",
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "native_error_m": 1.1443916996305594e-16,
+      "trigger_step": 25,
+      "resumed_at": 50,
+      "max_steps": 300,
+      "bddl_sha256": "ff27d199b053c81ed4d2fc3b9d2b85777d9043bf36689b6e4dc008fb09a5ed6e"
+    },
+    {
+      "id": "libero_goal/t6/s142-i0/BASE",
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "native_error_m": 2.2247786310271853e-16,
+      "trigger_step": null,
+      "resumed_at": null,
+      "max_steps": 300,
+      "bddl_sha256": "3d3af42d90dc7dde3a5a0a7580999d95a5dbc900c97f3883841abc0543a51600"
+    },
+    {
+      "id": "libero_goal/t6/s142-i0/D07",
+      "initial_state": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+      "native_error_m": 2.482534153247273e-16,
+      "trigger_step": 25,
+      "resumed_at": null,
+      "max_steps": 300,
+      "bddl_sha256": "2e945abd8f40f3f6bdb4b8c8d3936d62f3f30a4e37221e82b5fbdb859abe1f6f"
+    }
+  ],
+  "host": {
+    "passed": true,
+    "snapshots": [
+      {
+        "snapshot": "D10-025.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D10-026.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D10-050.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "BASE-000.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "BASE-020.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D07-000.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00022393725013181154
+      },
+      {
+        "snapshot": "D07-026.npz",
+        "checked_points": 12,
+        "max_component_error_m": 0.00023523458199559144
+      }
+    ]
+  },
+  "source_sha256": "0f50a87de08d4ef4f6d174f7499d04875a392c07250f0358a385371ba1f65ba2"
+}

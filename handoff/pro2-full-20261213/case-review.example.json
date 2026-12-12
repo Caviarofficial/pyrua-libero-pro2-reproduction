@@ -1,0 +1,14 @@
+{
+  "reviewed_row": "suite/t0/s142-i0/CASE",
+  "mechanical_sha256": "replace-with-mechanical-report-sha256",
+  "checks": {
+    "official_rgb": false,
+    "depth_semantics": false,
+    "calibration": false,
+    "back_projection": false,
+    "actions_and_proprioception": false,
+    "official_trigger_or_reset_event": false,
+    "frozen_host_tools": false
+  },
+  "notes": "Record fixture, observed effect and geometry/host evidence"
+}
