@@ -62,6 +62,7 @@ def main():
     p.add_argument('output',type=Path)
     p.add_argument('--stage',type=int,nargs='+',required=True)
     p.add_argument('--limit',type=int)
+    p.add_argument('--dry-run',action='store_true')
     args=p.parse_args()
     plan,gate=read(args.plan),read(args.gate)
     sha=content_hash(args.plan)
@@ -70,14 +71,14 @@ def main():
         catalog=json.load(reply)
     assert catalog['task_manifest_sha256']==plan['task_manifest_sha256']
     live={(r['suite'],r['task_id'],r['case_id']):r for r in catalog['tasks']}
-    args.output.mkdir(parents=True,exist_ok=True)
     ledger=args.output/'ledger.json'
     results=read(ledger) if ledger.exists() else {'plan_sha256':sha,'rows':{}}
     assert results['plan_sha256']==sha
     selected=[r for r in plan['runs'] if r['stage'] in args.stage and r['id'] not in results['rows']]
+    unqualified=sum(row['id'] not in gate['rows'] for row in selected)
     selected=[r for r in selected if r['id'] in gate['rows']]
-    assert selected, 'No new evidence-qualified rows'
-    for row in selected[:args.limit]:
+    qualified=[]
+    for row in selected:
         key=row['id']
         proof=gate['rows'][key]
         approved=live[row['suite'],row['base_task_id'],row['case_id']]
@@ -85,7 +86,17 @@ def main():
         evidence=(args.gate.parent/proof['evidence']).resolve()
         evidence.relative_to(args.gate.parent.resolve())
         assert content_hash(evidence)==proof['evidence_sha256']
-        row=dict(row,initial_state=proof['initial_state'])
+        qualified.append(dict(row,initial_state=proof['initial_state']))
+    if args.dry_run:
+        print(json.dumps(dict(ready=len(qualified),awaiting_evidence=unqualified,
+                              registered=len(results['rows']),next_ids=[r['id'] for r in qualified[:args.limit]])))
+        return
+    if not qualified:
+        print('No new evidence-qualified rows')
+        return
+    args.output.mkdir(parents=True,exist_ok=True)
+    for row in qualified[:args.limit]:
+        key=row['id']
         folder=args.output/key
         folder.mkdir(exist_ok=True,parents=True)
         for source in sorted(folder.glob('attempt-*/transport-report.json')):
@@ -103,7 +114,7 @@ def main():
             env=dict(os.environ,PYRUA_PRO2_VARIANT=row['case_id'],
                 PYRUA_PRO2_INIT_STATE_ID=str(row['init_state_id']),
                 PYRUA_PRO2_MAX_STEPS=str(row['max_steps']),
-                PYRUA_PRO2_EXPECTED_INITIAL_STATE=proof['initial_state'])
+                PYRUA_PRO2_EXPECTED_INITIAL_STATE=row['initial_state'])
             cmd=[sys.executable,'-m','experiments.pyrua_reproduction.pro2_bridge.model_runtime',
                  'B','--suite',row['suite'],'--task',str(row['base_task_id']),
                  '--seed',str(row['seed']),'--out',str(attempt.resolve())]

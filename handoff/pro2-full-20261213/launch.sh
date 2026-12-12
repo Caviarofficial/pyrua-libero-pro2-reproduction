@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
-mode="${1:?Use preflight, qualify, probe, or run}"
+mode="${1:?Use preflight, server-smoke, queue-preview, qualify, probe, or run}"
 shift
 source "$here/env.sh"
 # Keep the hashed original config untouched. Write host-specific copies.
@@ -55,7 +55,7 @@ case "$mode" in
         PYTHONPATH="$official_pythonpath" LIBERO_CONFIG_PATH="$runtime_cfg/official" \
             "$PRO2_PYTHON" "$here/qualify.py" "$@"
         ;;
-    server-smoke|run)
+    server-smoke|queue-preview|run)
         "$PYRUA_PYTHON" "$here/preflight.py"
         service_out="$(mktemp -d "${PRO2_RUN_ROOT:-/tmp}/pyrua-catalog.XXXXXX")"
         mkdir -p "$service_out"
@@ -83,6 +83,8 @@ case "$mode" in
         test -s "$service_out/catalog.json"
         if [[ "$mode" == server-smoke ]]; then
             "$PYRUA_PYTHON" "$here/server_smoke.py" "$@"
+        elif [[ "$mode" == queue-preview ]]; then
+            "$PYRUA_PYTHON" "$here/run_queue.py" --dry-run "$@"
         else
             test -r "$LOCAL_CODEX_AUTH"
             mkdir -m 700 /tmp/pyrua-execution-codex-home

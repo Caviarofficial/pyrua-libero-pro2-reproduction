@@ -21,8 +21,9 @@ bash "$P/launch.sh" server-smoke
 
 ```bash
 OUT="$PWD/results/full-pro2"
+bash "$P/launch.sh" queue-preview "$P/全清单6752.json" "$P/gate-all.json" "$OUT" --stage 0 --limit 1
 bash "$P/launch.sh" run "$P/全清单6752.json" "$P/gate-all.json" "$OUT" --stage 0 --limit 1
-python3 "$P/summarize.py" "$P/全清单6752.json" "$OUT/ledger.json"
+python3 "$P/summarize.py" "$P/全清单6752.json" "$OUT/ledger.json" "$OUT/summary.json"
 ```
 
 核对回执后去掉 `--limit 1` 即可续跑当前已放行行。同一输出目录请维持一个进程。重启使用同一清单，完整回执可恢复。每行保留原始尝试记录，传输故障最多重试一次。若已产出结果而回执缺字段，先保留日志并排查。已有历史结果可在 `prior/` 核对。两份清单的哈希独立，使用 `held-out清单1356.json` 时须传 `gate-test.json`。
