@@ -1,0 +1,14 @@
+{
+  "expected": 813,
+  "file_keys": 812,
+  "absent": [
+    "paligemma_with_expert.paligemma.model.language_model.embed_tokens.weight"
+  ],
+  "unused": [],
+  "shape_mismatch": [],
+  "asset_id": "physical-intelligence/libero",
+  "norm_keys": [
+    "actions",
+    "state"
+  ]
+}

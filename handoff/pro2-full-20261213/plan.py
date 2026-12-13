@@ -20,6 +20,21 @@ def uid(row):
     return '{suite}/t{base_task_id}/s{seed}-i{init_state_id}/{case_id}'.format(**row)
 
 
+def select_rows(plan, row_file):
+    rows = plan['runs']
+    if row_file is None:
+        return rows
+    ids = row_file.read_text(encoding='utf-8').split()
+    if not ids or len(ids) != len(set(ids)):
+        raise ValueError('Row selection must contain unique, nonempty IDs')
+    wanted = set(ids)
+    selected = [row for row in rows if row['id'] in wanted]
+    missing = wanted.difference(row['id'] for row in selected)
+    if missing:
+        raise ValueError(f'Unknown row IDs: {sorted(missing)}')
+    return selected
+
+
 def generate(scope, data=HERE / 'catalog'):
     manifest = data / 'task_manifest.json'
     split_path = data / 'benchmark_split_v1.json'

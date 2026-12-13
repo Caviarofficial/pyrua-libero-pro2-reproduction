@@ -1,0 +1,14 @@
+libero_object/t1/s142-i0/BASE
+libero_object/t1/s142-i0/D07
+libero_object/t1/s142-i0/D18
+libero_object/t1/s143-i1/BASE
+libero_object/t1/s143-i1/D07
+libero_object/t1/s143-i1/D18
+libero_10/t2/s144-i2/BASE
+libero_10/t2/s144-i2/D07
+libero_10/t2/s145-i3/BASE
+libero_10/t2/s145-i3/D07
+libero_10/t8/s144-i2/BASE
+libero_10/t8/s144-i2/D10
+libero_10/t8/s145-i3/BASE
+libero_10/t8/s145-i3/D10
