@@ -3,16 +3,22 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+from plan import content_hash, select_rows
 
 p=argparse.ArgumentParser()
 p.add_argument('plan',type=Path)
 p.add_argument('ledger',type=Path)
 p.add_argument('out',type=Path)
+p.add_argument('--row-file',type=Path)
 a=p.parse_args()
 plan=json.loads(a.plan.read_text())
-ledger=json.loads(a.ledger.read_text())['rows']
+receipt=json.loads(a.ledger.read_text())
+if receipt['plan_sha256'] != content_hash(a.plan):
+    raise ValueError('Ledger and plan hashes differ')
+rows=select_rows(plan,a.row_file)
+ledger={row['id']:receipt['rows'][row['id']] for row in rows if row['id'] in receipt['rows']}
 groups={}
-for row in plan['runs']:
+for row in rows:
     key='/'.join([row['split'],row['suite'],row['case_id']])
     stat=groups.setdefault(key,Counter())
     stat['planned']+=1
@@ -29,7 +35,7 @@ for row in plan['runs']:
 for stat in groups.values():
     stat['pending']=stat['planned']-stat['audited']
 paired={}
-for row in plan['runs']:
+for row in rows:
     if row['case_id']=='BASE':
         continue
     key='/'.join([row['split'],row['suite'],row['case_id']])
@@ -38,4 +44,4 @@ for row in plan['runs']:
     b=ledger.get(base_id);v=ledger.get(row['id'])
     if b and v:
         paired[key][f"{int(b['success'])}->{int(v['success'])}"]+=1
-a.out.write_text(json.dumps(dict(planned=len(plan['runs']),audited=len(ledger),groups=groups,paired=paired),indent=2)+'\n')
+a.out.write_text(json.dumps(dict(planned=len(rows),audited=len(ledger),groups=groups,paired=paired),indent=2)+'\n')

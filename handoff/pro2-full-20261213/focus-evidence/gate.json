@@ -1,0 +1,90 @@
+{
+  "plan_sha256": "820f2973fc3d6af27f0c33f793b03742793db075f7537f498b67efbe2bc94d87",
+  "manifest_sha256": "71a6e4e25a2a4a162844d77136e7bff8e6f69c839d2d8194620c4afeabde2bba",
+  "rows": {
+    "libero_object/t1/s142-i0/BASE": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "gate-evidence-0-libero_object-t1-s142.json",
+      "evidence_sha256": "afe93174cc9bdc8cef82c5c70053afc1a97c02aad05647cc32d45adf03f3134e",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s142-i0/D07": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "gate-evidence-0-libero_object-t1-s142.json",
+      "evidence_sha256": "afe93174cc9bdc8cef82c5c70053afc1a97c02aad05647cc32d45adf03f3134e",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s142-i0/D18": {
+      "initial_state": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+      "evidence": "gate-evidence-2-libero_object--t1--s142-i0--D18-review.json",
+      "evidence_sha256": "80dcc888a6dae82f6ce431bf09fe333fd1ce52c08f1945f1b30c4d8fcec0ef1c",
+      "scope": "reviewed-extended-geometry"
+    },
+    "libero_object/t1/s143-i1/BASE": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "gate-evidence-0-libero_object-t1-s143.json",
+      "evidence_sha256": "8610a5acdd88ffd0d5a7ef92677273ad772dd918491741bedaa78e9e439ccdbc",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s143-i1/D07": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "gate-evidence-0-libero_object-t1-s143.json",
+      "evidence_sha256": "8610a5acdd88ffd0d5a7ef92677273ad772dd918491741bedaa78e9e439ccdbc",
+      "scope": "prior official paired sensor and frozen-tool acceptance"
+    },
+    "libero_object/t1/s143-i1/D18": {
+      "initial_state": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+      "evidence": "gate-evidence-2-libero_object--t1--s143-i1--D18-review.json",
+      "evidence_sha256": "4dd53eaf5f6bd8b5f74abfba5130c4166e22b441e2bbb7b75fb3f601746139f0",
+      "scope": "reviewed-extended-geometry"
+    },
+    "libero_10/t2/s144-i2/BASE": {
+      "initial_state": "20f5795ed09b198b47c516f812861405c5689c3e87beb6600c47b33d176837ad",
+      "evidence": "gate-evidence-1-libero_10-2-144.json",
+      "evidence_sha256": "c3d5b8bec013e8b3f579633033d96949193bdd3210b66b4acd1ddb3611669c9b",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t2/s144-i2/D07": {
+      "initial_state": "20f5795ed09b198b47c516f812861405c5689c3e87beb6600c47b33d176837ad",
+      "evidence": "gate-evidence-1-libero_10-2-144.json",
+      "evidence_sha256": "c3d5b8bec013e8b3f579633033d96949193bdd3210b66b4acd1ddb3611669c9b",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t2/s145-i3/BASE": {
+      "initial_state": "d9b91063bbe98802b11ad7c37beb21ab30565ce73a51e997d673725185a08ed8",
+      "evidence": "gate-evidence-1-libero_10-2-145.json",
+      "evidence_sha256": "f16072775bc90c40e3b82dd2124a6d06f3edd9613d593a1ce53a49ea9bedb817",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t2/s145-i3/D07": {
+      "initial_state": "d9b91063bbe98802b11ad7c37beb21ab30565ce73a51e997d673725185a08ed8",
+      "evidence": "gate-evidence-1-libero_10-2-145.json",
+      "evidence_sha256": "f16072775bc90c40e3b82dd2124a6d06f3edd9613d593a1ce53a49ea9bedb817",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t8/s144-i2/BASE": {
+      "initial_state": "a10e9918bdb1fded1cc0d02e0acd4e03218682bdfb80a9d9f54d3358781a7488",
+      "evidence": "gate-evidence-1-libero_10-8-144.json",
+      "evidence_sha256": "f275967f1f5067febe6a73b13c6ed0fbda18015cba3aaf50d0be40bafbc4a9f2",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t8/s144-i2/D10": {
+      "initial_state": "a10e9918bdb1fded1cc0d02e0acd4e03218682bdfb80a9d9f54d3358781a7488",
+      "evidence": "gate-evidence-1-libero_10-8-144.json",
+      "evidence_sha256": "f275967f1f5067febe6a73b13c6ed0fbda18015cba3aaf50d0be40bafbc4a9f2",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t8/s145-i3/BASE": {
+      "initial_state": "3c9879f4969343e3a57812be546e7eafc62955515a583673c96910cd1af641b5",
+      "evidence": "gate-evidence-1-libero_10-8-145.json",
+      "evidence_sha256": "8334f66f1c9d792c14b7fb965d5d84e00691a02c27d17d10291ef719b4500cbf",
+      "scope": "same-action-verified"
+    },
+    "libero_10/t8/s145-i3/D10": {
+      "initial_state": "3c9879f4969343e3a57812be546e7eafc62955515a583673c96910cd1af641b5",
+      "evidence": "gate-evidence-1-libero_10-8-145.json",
+      "evidence_sha256": "8334f66f1c9d792c14b7fb965d5d84e00691a02c27d17d10291ef719b4500cbf",
+      "scope": "same-action-verified"
+    }
+  }
+}

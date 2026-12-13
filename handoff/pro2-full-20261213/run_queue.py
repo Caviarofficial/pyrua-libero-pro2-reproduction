@@ -8,7 +8,7 @@ import subprocess
 import sys
 from urllib.request import urlopen
 
-from plan import content_hash
+from plan import content_hash, select_rows
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
@@ -62,6 +62,7 @@ def main():
     p.add_argument('output',type=Path)
     p.add_argument('--stage',type=int,nargs='+',required=True)
     p.add_argument('--limit',type=int)
+    p.add_argument('--row-file',type=Path,help='Only submit listed row IDs, in frozen plan order')
     p.add_argument('--dry-run',action='store_true')
     args=p.parse_args()
     plan,gate=read(args.plan),read(args.gate)
@@ -74,7 +75,7 @@ def main():
     ledger=args.output/'ledger.json'
     results=read(ledger) if ledger.exists() else {'plan_sha256':sha,'rows':{}}
     assert results['plan_sha256']==sha
-    selected=[r for r in plan['runs'] if r['stage'] in args.stage and r['id'] not in results['rows']]
+    selected=[r for r in select_rows(plan,args.row_file) if r['stage'] in args.stage and r['id'] not in results['rows']]
     unqualified=sum(row['id'] not in gate['rows'] for row in selected)
     selected=[r for r in selected if r['id'] in gate['rows']]
     qualified=[]

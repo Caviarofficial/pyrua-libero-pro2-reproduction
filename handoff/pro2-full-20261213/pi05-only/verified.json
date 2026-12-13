@@ -1,0 +1,484 @@
+{
+  "scope": "Pi0.5 only",
+  "episodes": 14,
+  "policy_calls": 907,
+  "steps": 4517,
+  "pairs": [
+    {
+      "row": "libero_object/t1/s142-i0/D07",
+      "base_success": true,
+      "success": false,
+      "base_steps": 128,
+      "steps": 280,
+      "trigger_step": 34,
+      "policy_calls": 56,
+      "official_goals": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 128,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 35,
+      "first_different_wrist_images": 35,
+      "first_different_states": 40,
+      "first_different_raw_action": 35
+    },
+    {
+      "row": "libero_object/t1/s142-i0/D18",
+      "base_success": true,
+      "success": true,
+      "base_steps": 128,
+      "steps": 164,
+      "trigger_step": 67,
+      "policy_calls": 33,
+      "official_goals": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 164,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 128,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 70,
+      "first_different_wrist_images": 70,
+      "first_different_states": 70,
+      "first_different_raw_action": 70
+    },
+    {
+      "row": "libero_object/t1/s143-i1/D07",
+      "base_success": true,
+      "success": false,
+      "base_steps": 129,
+      "steps": 280,
+      "trigger_step": 32,
+      "policy_calls": 56,
+      "official_goals": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 129,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 35,
+      "first_different_wrist_images": 35,
+      "first_different_states": 40,
+      "first_different_raw_action": 35
+    },
+    {
+      "row": "libero_object/t1/s143-i1/D18",
+      "base_success": true,
+      "success": true,
+      "base_steps": 129,
+      "steps": 167,
+      "trigger_step": 66,
+      "policy_calls": 34,
+      "official_goals": [
+        [
+          "in",
+          "cream_cheese_1",
+          "basket_1_contain_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 167,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false
+          ]
+        },
+        {
+          "step": 129,
+          "satisfied": [
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 70,
+      "first_different_wrist_images": 70,
+      "first_different_states": 70,
+      "first_different_raw_action": 70
+    },
+    {
+      "row": "libero_10/t2/s144-i2/D07",
+      "base_success": true,
+      "success": false,
+      "base_steps": 259,
+      "steps": 520,
+      "trigger_step": 44,
+      "policy_calls": 104,
+      "official_goals": [
+        [
+          "turnon",
+          "flat_stove_1"
+        ],
+        [
+          "on",
+          "moka_pot_1",
+          "flat_stove_1_cook_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false
+          ]
+        },
+        {
+          "step": 89,
+          "satisfied": [
+            true,
+            false
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false
+          ]
+        },
+        {
+          "step": 97,
+          "satisfied": [
+            true,
+            false
+          ]
+        },
+        {
+          "step": 259,
+          "satisfied": [
+            true,
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 45,
+      "first_different_wrist_images": 45,
+      "first_different_states": 50,
+      "first_different_raw_action": 45
+    },
+    {
+      "row": "libero_10/t2/s145-i3/D07",
+      "base_success": true,
+      "success": false,
+      "base_steps": 267,
+      "steps": 520,
+      "trigger_step": 42,
+      "policy_calls": 104,
+      "official_goals": [
+        [
+          "turnon",
+          "flat_stove_1"
+        ],
+        [
+          "on",
+          "moka_pot_1",
+          "flat_stove_1_cook_region"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false
+          ]
+        },
+        {
+          "step": 84,
+          "satisfied": [
+            true,
+            false
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false
+          ]
+        },
+        {
+          "step": 104,
+          "satisfied": [
+            true,
+            false
+          ]
+        },
+        {
+          "step": 267,
+          "satisfied": [
+            true,
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 45,
+      "first_different_wrist_images": 45,
+      "first_different_states": 50,
+      "first_different_raw_action": 45
+    },
+    {
+      "row": "libero_10/t8/s144-i2/D10",
+      "base_success": false,
+      "success": true,
+      "base_steps": 520,
+      "steps": 452,
+      "trigger_step": 100,
+      "policy_calls": 91,
+      "official_goals": [
+        [
+          "on",
+          "moka_pot_1",
+          "flat_stove_1_cook_region"
+        ],
+        [
+          "on",
+          "moka_pot_2",
+          "flat_stove_1_cook_region"
+        ],
+        [
+          "turnon",
+          "flat_stove_1"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "step": 235,
+          "satisfied": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "step": 452,
+          "satisfied": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "step": 187,
+          "satisfied": [
+            false,
+            true,
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 105,
+      "first_different_wrist_images": 105,
+      "first_different_states": 110,
+      "first_different_raw_action": 105
+    },
+    {
+      "row": "libero_10/t8/s145-i3/D10",
+      "base_success": true,
+      "success": true,
+      "base_steps": 418,
+      "steps": 413,
+      "trigger_step": 95,
+      "policy_calls": 83,
+      "official_goals": [
+        [
+          "on",
+          "moka_pot_1",
+          "flat_stove_1_cook_region"
+        ],
+        [
+          "on",
+          "moka_pot_2",
+          "flat_stove_1_cook_region"
+        ],
+        [
+          "turnon",
+          "flat_stove_1"
+        ]
+      ],
+      "goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "step": 209,
+          "satisfied": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "step": 413,
+          "satisfied": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "base_goal_changes": [
+        {
+          "step": 0,
+          "satisfied": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "step": 209,
+          "satisfied": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "step": 418,
+          "satisfied": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "first_different_main_images": 100,
+      "first_different_wrist_images": 100,
+      "first_different_states": 105,
+      "first_different_raw_action": 100
+    }
+  ],
+  "receipt_sha256": {
+    "libero_object/t1/s142-i0/BASE": "086f02370528474141e16740f1aa587d20f1530ef670ee50c02142c133083b2f",
+    "libero_object/t1/s142-i0/D07": "44e6296cebd3fa2e93d7a0e424924f81e0760ee38222f6f114d745f20bec21aa",
+    "libero_object/t1/s142-i0/D18": "4671690ca295ef3569d760bf0b1646c14b98764ab4664efd152577032baae953",
+    "libero_object/t1/s143-i1/BASE": "d80ae2cde5bc848996aae6c77fdb49ace3db242cb225d3cd7ec8d9a2e55e40ad",
+    "libero_object/t1/s143-i1/D07": "6607faa38e16fd2542b8613f07b0852febe3b9a2c7fc86471a0d43565906b03f",
+    "libero_object/t1/s143-i1/D18": "ea949a04a528165973fdddac1a9f4d36f42ecc11809aa5c9e64525d7b8a30bc3",
+    "libero_10/t2/s144-i2/BASE": "14a14f365ada95d10e6bbfbb67894a0ed6db70708811f41cc7c760aeceed16c2",
+    "libero_10/t2/s144-i2/D07": "d2cb7634bc161516c8814c5903365209c3a3ea498704dab7780a9a62d7a3c3d4",
+    "libero_10/t2/s145-i3/BASE": "921b9bf72e42969bc74831456a9b9d42c5435afddca1f01bfad7ee0d85095e91",
+    "libero_10/t2/s145-i3/D07": "3309a7cc1110c8a57fc8ce791fed3aec400a6900214843e5a6521f5702ec1806",
+    "libero_10/t8/s144-i2/BASE": "5868843dfc3f288b6b61e1679acdbcd2ac844c2beac6306b03c61bae5de87aa9",
+    "libero_10/t8/s144-i2/D10": "20cd780801e24321e699d49ab518305aad60bb371d891944b8bbd6faa531339c",
+    "libero_10/t8/s145-i3/BASE": "735ec6b7b954601ec6ecef91de33b856564d91c259bf32eb9e86a175ced8d031",
+    "libero_10/t8/s145-i3/D10": "491810b6eb32b9f7a91ec8acb37308f23cf10eb21f9fb68f3253d944a4b26e8e"
+  }
+}
