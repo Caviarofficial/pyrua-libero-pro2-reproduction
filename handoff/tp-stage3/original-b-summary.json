@@ -1,0 +1,816 @@
+{
+  "recovery12/libero_object/1/143/1/BASE": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 454666,
+    "official_steps": 207,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 386770,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 67896
+    }
+  },
+  "held36/libero_object/1/143/1/D10": {
+    "success": false,
+    "requests": 9,
+    "microdollars": 480288,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 404570,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 75718
+    }
+  },
+  "recovery12/libero_object/8/143/1/D18": {
+    "success": true,
+    "requests": 10,
+    "microdollars": 519350,
+    "official_steps": 245,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 449578,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 69772
+    }
+  },
+  "long60/libero_10/6/142/0/D07": {
+    "success": false,
+    "requests": 11,
+    "microdollars": 781558,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 694146,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 87412
+    }
+  },
+  "long60/libero_10/6/142/0/BASE": {
+    "success": false,
+    "requests": 10,
+    "microdollars": 635328,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 552488,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 82840
+    }
+  },
+  "long60/libero_10/7/142/0/BASE": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 518830,
+    "official_steps": 474,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 427974,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 90856
+    }
+  },
+  "long60/libero_10/0/143/1/D07": {
+    "success": true,
+    "requests": 10,
+    "microdollars": 595920,
+    "official_steps": 432,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 504220,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 91700
+    }
+  },
+  "recovery12/libero_object/1/142/0/D02": {
+    "success": false,
+    "requests": 12,
+    "microdollars": 661920,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 10,
+      "active_microdollars": 585960,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 75960
+    }
+  },
+  "extra24/libero_object/8/142/0/D14": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 308342,
+    "official_steps": 214,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 248186,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60156
+    }
+  },
+  "long60/libero_10/2/142/0/D10": {
+    "success": false,
+    "requests": 12,
+    "microdollars": 764574,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 10,
+      "active_microdollars": 662462,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 102112
+    }
+  },
+  "held36/libero_spatial/8/142/0/D07": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 375746,
+    "official_steps": 200,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 310058,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 65688
+    }
+  },
+  "long60/libero_10/2/142/0/BASE": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 492492,
+    "official_steps": 369,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 418134,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 74358
+    }
+  },
+  "long60/libero_10/9/142/0/BASE": {
+    "success": false,
+    "requests": 13,
+    "microdollars": 974658,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 11,
+      "active_microdollars": 856522,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 118136
+    }
+  },
+  "extra24/libero_object/8/143/1/BASE": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 357872,
+    "official_steps": 214,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 295778,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 62094
+    }
+  },
+  "extra24/libero_goal/6/142/0/D14": {
+    "success": false,
+    "requests": 10,
+    "microdollars": 763356,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 668782,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 94574
+    }
+  },
+  "recovery12/libero_object/8/142/0/D18": {
+    "success": false,
+    "requests": 8,
+    "microdollars": 431300,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 365364,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 65936
+    }
+  },
+  "extra24/libero_goal/6/143/1/S11": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 409164,
+    "official_steps": 153,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 346680,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 62484
+    }
+  },
+  "extra24/libero_goal/6/143/1/D14": {
+    "success": false,
+    "requests": 9,
+    "microdollars": 510174,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 422866,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 87308
+    }
+  },
+  "extra24/libero_spatial/8/142/0/D14": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 343428,
+    "official_steps": 177,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 279602,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 63826
+    }
+  },
+  "long60/libero_10/7/143/1/D10": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 515996,
+    "official_steps": 491,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 440036,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 75960
+    }
+  },
+  "long60/libero_10/3/142/0/BASE": {
+    "success": true,
+    "requests": 11,
+    "microdollars": 893236,
+    "official_steps": 430,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 529218,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 364018
+    }
+  },
+  "held36/libero_spatial/0/143/1/BASE": {
+    "success": false,
+    "requests": 11,
+    "microdollars": 603158,
+    "official_steps": 220,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 507922,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 95236
+    }
+  },
+  "long60/libero_10/1/143/1/D07": {
+    "success": true,
+    "requests": 8,
+    "microdollars": 458168,
+    "official_steps": 424,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 386186,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 71982
+    }
+  },
+  "long60/libero_10/6/143/1/D10": {
+    "success": false,
+    "requests": 13,
+    "microdollars": 791438,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 11,
+      "active_microdollars": 688632,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 102806
+    }
+  },
+  "long60/libero_10/2/143/1/D10": {
+    "success": true,
+    "requests": 11,
+    "microdollars": 630004,
+    "official_steps": 462,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 535642,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 94362
+    }
+  },
+  "recovery12/libero_object/1/142/0/D18": {
+    "success": false,
+    "requests": 8,
+    "microdollars": 635158,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 547186,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 87972
+    }
+  },
+  "held36/libero_goal/6/142/0/BASE": {
+    "success": true,
+    "requests": 5,
+    "microdollars": 295780,
+    "official_steps": 123,
+    "phases": {
+      "active_requests": 3,
+      "active_microdollars": 230618,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 65162
+    }
+  },
+  "long60/libero_10/1/142/0/D10": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 398904,
+    "official_steps": 400,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 330198,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 68706
+    }
+  },
+  "extra24/libero_spatial/8/142/0/S11": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 301592,
+    "official_steps": 140,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 241940,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 59652
+    }
+  },
+  "long60/libero_10/8/142/0/BASE": {
+    "success": false,
+    "requests": 13,
+    "microdollars": 791640,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 11,
+      "active_microdollars": 684690,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 106950
+    }
+  },
+  "long60/libero_10/5/143/1/D10": {
+    "success": false,
+    "requests": 18,
+    "microdollars": 1110708,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 16,
+      "active_microdollars": 992214,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 118494
+    }
+  },
+  "long60/libero_10/0/142/0/D10": {
+    "success": true,
+    "requests": 11,
+    "microdollars": 794368,
+    "official_steps": 493,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 712592,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 81776
+    }
+  },
+  "recovery12/libero_object/8/143/1/BASE": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 364182,
+    "official_steps": 216,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 299562,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 64620
+    }
+  },
+  "held36/libero_goal/6/142/0/D07": {
+    "success": false,
+    "requests": 9,
+    "microdollars": 678902,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 592422,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 86480
+    }
+  },
+  "long60/libero_10/1/143/1/BASE": {
+    "success": true,
+    "requests": 8,
+    "microdollars": 682336,
+    "official_steps": 445,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 595334,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 87002
+    }
+  },
+  "extra24/libero_spatial/8/142/0/D01": {
+    "success": false,
+    "requests": 9,
+    "microdollars": 516372,
+    "official_steps": 220,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 425704,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 90668
+    }
+  },
+  "extra24/libero_object/8/142/0/S11": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 351768,
+    "official_steps": 216,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 291888,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 59880
+    }
+  },
+  "held36/libero_goal/6/143/1/BASE": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 402486,
+    "official_steps": 125,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 341752,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60734
+    }
+  },
+  "extra24/libero_spatial/8/143/1/D14": {
+    "success": true,
+    "requests": 8,
+    "microdollars": 421732,
+    "official_steps": 189,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 354792,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 66940
+    }
+  },
+  "held36/libero_object/8/143/1/D07": {
+    "success": false,
+    "requests": 8,
+    "microdollars": 469594,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 384382,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 85212
+    }
+  },
+  "held36/libero_spatial/0/142/0/D07": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 319930,
+    "official_steps": 123,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 257412,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 62518
+    }
+  },
+  "long60/libero_10/8/143/1/BASE": {
+    "success": false,
+    "requests": 14,
+    "microdollars": 863992,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 12,
+      "active_microdollars": 753038,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 110954
+    }
+  },
+  "long60/libero_10/4/143/1/D07": {
+    "success": false,
+    "requests": 13,
+    "microdollars": 953070,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 11,
+      "active_microdollars": 860120,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 92950
+    }
+  },
+  "extra24/libero_object/8/142/0/D01": {
+    "success": true,
+    "requests": 6,
+    "microdollars": 308430,
+    "official_steps": 221,
+    "phases": {
+      "active_requests": 4,
+      "active_microdollars": 248146,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60284
+    }
+  },
+  "long60/libero_10/4/143/1/D10": {
+    "success": false,
+    "requests": 11,
+    "microdollars": 675558,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 586946,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 88612
+    }
+  },
+  "held36/libero_goal/6/143/1/D10": {
+    "success": false,
+    "requests": 11,
+    "microdollars": 639470,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 558512,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 80958
+    }
+  },
+  "long60/libero_10/2/143/1/D07": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 518810,
+    "official_steps": 490,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 443886,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 74924
+    }
+  },
+  "held36/libero_object/1/143/1/D07": {
+    "success": false,
+    "requests": 10,
+    "microdollars": 544344,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 468546,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 75798
+    }
+  },
+  "held36/libero_goal/3/142/0/D10": {
+    "success": true,
+    "requests": 8,
+    "microdollars": 446852,
+    "official_steps": 257,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 377866,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 68986
+    }
+  },
+  "long60/libero_10/5/142/0/D07": {
+    "success": false,
+    "requests": 12,
+    "microdollars": 1047596,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 10,
+      "active_microdollars": 953186,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 94410
+    }
+  },
+  "long60/libero_10/8/143/1/D10": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 633546,
+    "official_steps": 479,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 554958,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 78588
+    }
+  },
+  "held36/libero_goal/6/143/1/D07": {
+    "success": false,
+    "requests": 11,
+    "microdollars": 589730,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 9,
+      "active_microdollars": 511826,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 77904
+    }
+  },
+  "held36/libero_object/8/142/0/D10": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 346450,
+    "official_steps": 217,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 285486,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60964
+    }
+  },
+  "long60/libero_10/1/142/0/D07": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 503624,
+    "official_steps": 470,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 428178,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 75446
+    }
+  },
+  "extra24/libero_object/8/143/1/D01": {
+    "success": false,
+    "requests": 9,
+    "microdollars": 495836,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 420466,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 75370
+    }
+  },
+  "long60/libero_10/0/142/0/BASE": {
+    "success": true,
+    "requests": 9,
+    "microdollars": 612514,
+    "official_steps": 419,
+    "phases": {
+      "active_requests": 7,
+      "active_microdollars": 533846,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 78668
+    }
+  },
+  "held36/libero_object/1/143/1/BASE": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 352066,
+    "official_steps": 201,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 291696,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60370
+    }
+  },
+  "long60/libero_10/3/142/0/D07": {
+    "success": false,
+    "requests": 10,
+    "microdollars": 621316,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 522744,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 98572
+    }
+  },
+  "long60/libero_10/4/142/0/D07": {
+    "success": false,
+    "requests": 10,
+    "microdollars": 570078,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 8,
+      "active_microdollars": 478904,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 91174
+    }
+  },
+  "recovery12/libero_object/8/142/0/BASE": {
+    "success": true,
+    "requests": 7,
+    "microdollars": 437204,
+    "official_steps": 214,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 371890,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 65314
+    }
+  },
+  "long60/libero_10/8/142/0/D07": {
+    "success": false,
+    "requests": 12,
+    "microdollars": 752286,
+    "official_steps": 520,
+    "phases": {
+      "active_requests": 10,
+      "active_microdollars": 647126,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 105160
+    }
+  },
+  "held36/libero_object/8/142/0/D07": {
+    "success": false,
+    "requests": 8,
+    "microdollars": 519320,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 431424,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 87896
+    }
+  },
+  "extra24/libero_goal/6/143/1/BASE": {
+    "success": true,
+    "requests": 5,
+    "microdollars": 372400,
+    "official_steps": 124,
+    "phases": {
+      "active_requests": 3,
+      "active_microdollars": 312106,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 60294
+    }
+  },
+  "held36/libero_goal/3/143/1/D10": {
+    "success": false,
+    "requests": 7,
+    "microdollars": 426104,
+    "official_steps": 300,
+    "phases": {
+      "active_requests": 5,
+      "active_microdollars": 338346,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 87758
+    }
+  },
+  "long60/libero_10/9/142/0/D10": {
+    "success": false,
+    "requests": 12,
+    "microdollars": 789826,
+    "official_steps": 495,
+    "phases": {
+      "active_requests": 12,
+      "active_microdollars": 789826
+    }
+  },
+  "extra24/libero_spatial/8/142/0/BASE": {
+    "success": true,
+    "requests": 5,
+    "microdollars": 298454,
+    "official_steps": 135,
+    "phases": {
+      "active_requests": 3,
+      "active_microdollars": 233616,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 64838
+    }
+  },
+  "recovery12/libero_object/1/143/1/D02": {
+    "success": false,
+    "requests": 8,
+    "microdollars": 445024,
+    "official_steps": 280,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 360194,
+      "truncated_tail_requests": 2,
+      "truncated_tail_microdollars": 84830
+    }
+  },
+  "extra24/libero_object/8/142/0/BASE": {
+    "success": true,
+    "requests": 8,
+    "microdollars": 419454,
+    "official_steps": 217,
+    "phases": {
+      "active_requests": 6,
+      "active_microdollars": 352948,
+      "success_tail_requests": 2,
+      "success_tail_microdollars": 66506
+    }
+  }
+}

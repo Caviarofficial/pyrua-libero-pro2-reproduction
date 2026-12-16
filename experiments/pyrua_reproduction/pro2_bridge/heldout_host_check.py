@@ -24,7 +24,7 @@ class ReadOnlyPackets:
         pass
 
 
-def check(files, temp):
+def check(files, temp, extra_pixels=None):
     def load(file):
         with np.load(file) as packet:
             return dict(packet)
@@ -54,7 +54,12 @@ def check(files, temp):
                         near,far=meta['depth_near'],meta['depth_far']
                         z=near/(1-depth[:,:,0].astype(np.float32)*(1-near/far))
                         assert np.array_equal(z,actual_depth), (file,cam,'frozen metric depth')
-                    for row,col in ((n//2,n//2),(int(n*.30),int(n*.45)),(int(n*.68),int(n*.57))):
+                    points = [(n//2,n//2),(int(n*.30),int(n*.45)),(int(n*.68),int(n*.57))]
+                    if extra_pixels:
+                        point = extra_pixels.get(file.name, {}).get(f'{cam}/{n}')
+                        if point is not None:
+                            points.append(point)
+                    for row,col in points:
                         ref=back_project(obs,cam,row,col,policy=policy)
                         actual=robot.back_project(row,col,camera=cam,resolution=res)
                         assert actual.image_size==(n,n)

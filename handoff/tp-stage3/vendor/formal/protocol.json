@@ -1,0 +1,88 @@
+{
+  "version": "formal-v2",
+  "status": "pre-acceptance; freeze after true pair acceptance",
+  "source_baseline": {
+    "pyrua": "5f2da2939b0066ff15380d9504a0406c70072585",
+    "rpent": "886b3b274d3dd30bbc15615ea512d65ae90bc8b3",
+    "rlinf": "public rpent-rlinf0.3.0 plus passive auditing and necessary constructor seed workaround"
+  },
+  "cohort": "original frozen 8 tasks x 3 seeds x A/B=48",
+  "arms": {
+    "A": "native tool calling, original tool descriptions, clause-based Appendix-E prompt/guide cleaning, native images after tools",
+    "B": "native cells, full primitives, guides, on-demand images, pure feedback"
+  },
+  "model": {
+    "id": "gpt-6-astra",
+    "effort": "high",
+    "temperature": "not overridden",
+    "top_p": "not overridden",
+    "historical_backend_identity": "unavailable"
+  },
+  "budgets": {
+    "real_forwarded_request_cap": 40,
+    "secondary_cell_message_limit": 100000,
+    "native_episode_watchdog_s": 7200,
+    "mcp_tool_timeout_s": 300,
+    "mcp_timeout_cancels_cell": false,
+    "outer_cleanup_s": 150,
+    "extra_proxy_timeout_s": null,
+    "A_retries": "native CLI defaults; no override",
+    "B_request_and_stream_retries": 10
+  },
+  "vla": {
+    "lifecycle": "fresh private process for every episode; public entry-point option, author actual lifecycle unknown",
+    "study_reset_rng": false,
+    "mode": "eval",
+    "effective_sampler": "flow_ode",
+    "denoising_steps": 5,
+    "action_chunk": 5,
+    "action_dim": 7,
+    "rng_logging": "passive CPU/CUDA digests, no reseeding"
+  },
+  "environment": {
+    "reset_id": "sum(prior task trial counts) + seed % current task trials",
+    "constructor_seed_workaround": true,
+    "workaround_evidence": "Native same-seed spatial XML fixtures differ; seeded double boots and fixed-action replay match exactly",
+    "max_env_steps": 10000,
+    "policy_images": 256,
+    "high_images": 1024,
+    "depth": true,
+    "auto_reset": false,
+    "ignore_terminations": false,
+    "hardware": "local GPU Pi0.5, CPU SAM3",
+    "OPENPI_DATA_HOME": "/home/caviar/.cache/openpi",
+    "tokenizer": "Existing local paligemma_tokenizer.model, explicit cache path and file SHA256; no runtime download"
+  },
+  "technical_retry_rule": {
+    "max_attempts_per_allocated_arm": 3,
+    "selected_primary": "first complete protocol-valid attempt, independent of physical outcome",
+    "never_retry": "valid task failure, give-up or exhausted model-call budget",
+    "retry": "incomplete/missing transport or usage receipt, simulator/VLA/SAM infrastructure failure; retain native physical verdict and all known usage for every attempt",
+    "on_audit_violation": "stop and review, do not automatically replace a semantic protocol violation",
+    "on_three_technical_attempts": "stop for technical repair; no seed/task substitution or best-of selection",
+    "unknown_costs": "never fabricate, omit or splice across attempts"
+  },
+  "reporting": {
+    "axes": [
+      "native physical success",
+      "protocol validity",
+      "usage completeness"
+    ],
+    "paper_prices_as_of": "2026-09",
+    "scope_sets": [
+      "all valid episodes",
+      "all complete pairs",
+      "jointly solved pairs"
+    ],
+    "aggregation": "ratio of totals, not mean of per-pair ratios",
+    "post_success_calls": "included through native agent termination or real request cap",
+    "account_bill": "not measured"
+  },
+  "unavailable": [
+    "author final cleaned A original",
+    "author historical full lock",
+    "author VLA RNG/lifecycle",
+    "historical gateway/backend snapshot"
+  ],
+  "freeze_rule": "After every required acceptance passes, freeze configuration. Reopen only for hard failed checks or newly supplied author artifacts; algorithm improvements use separate C cohort."
+}

@@ -18,9 +18,11 @@ from .host import build_robot
 from .vla import Pro2Pi05Client
 
 
-def boot(cell, out_dir, *, rpent_root=None, vla_endpoint, sam3_endpoint):
+def boot(cell, out_dir, *, rpent_root=None, vla_endpoint, sam3_endpoint, env_factory=None):
     del rpent_root
-    remote = RemoteLiberoEnv(os.environ['PYRUA_PRO2_URL'], timeout=120)
+    # A relocated, busy host may need longer to load assets during reset.
+    http_timeout = int(os.environ.get('PYRUA_PRO2_HTTP_TIMEOUT_S', '120'))
+    remote = RemoteLiberoEnv(os.environ['PYRUA_PRO2_URL'], timeout=http_timeout)
     log = out_dir / 'pro2-events.jsonl'
     handle = remote._transport._handle
     init_state_id = int(os.environ.get('PYRUA_PRO2_INIT_STATE_ID', '0'))
@@ -39,12 +41,27 @@ def boot(cell, out_dir, *, rpent_root=None, vla_endpoint, sam3_endpoint):
         with log.open('a') as stream:
             stream.write(json.dumps({'time_unix': time.time(), **data}, default=str) + '\n')
 
+    mode = os.environ.get("PYRUA_PRO2_CANDIDATE_MONITOR")
+    candidate_arm = os.environ.get("PYRUA_PRO2_CANDIDATE_ARM")
+    if candidate_arm not in (None, "grasp_only", "placement_only", "combined") or (mode is not None and candidate_arm is not None):
+        raise ValueError("Candidate selection requires a supported and exclusive mode")
+    monitor = None
+
+    visual_archive = None
+    if os.environ.get("PYRUA_PRO2_CAPTURE_VISUAL") == "1":
+        from .visual_archive import VisualArchive
+
+        visual_archive = VisualArchive(out_dir / "visual-observations")
+
     def capture(response):
         reply = handle(response)
         if 'observation' in reply:
             if guard:
                 guard.check(reply)
             observation = reply['observation']
+            if visual_archive is not None:
+                visual_archive.save(observation, reply.get("next_step_index", 0),
+                                    reply.get("request_id"))
             reproducibility = reply.get('environment_reproducibility')
             if expected_state and reproducibility is not None:
                 if reproducibility['initial_state_fingerprint'] != expected_state:
@@ -75,12 +92,31 @@ def boot(cell, out_dir, *, rpent_root=None, vla_endpoint, sam3_endpoint):
         spec['max_steps'] = int(max_steps)
     record({'event': 'episode_configuration', 'native_policy_inputs': native_policy_inputs,
             'official_goal_audit': audit_goals, 'prefix_steps': len(guard.proof['actions']) if guard else 0, **spec})
-    env = LiberoEnv(remote, native_policy_inputs=native_policy_inputs,
-                    prefix_actions=guard.proof['actions'] if guard else (), **spec)
+    env_type = LiberoEnv if env_factory is None else env_factory
+    env = env_type(remote, native_policy_inputs=native_policy_inputs,
+                   prefix_actions=guard.proof['actions'] if guard else (), **spec)
     try:
+        sam = Sam3Client(HttpRpcClient(sam3_endpoint))
+        if mode is not None:
+            from .candidate_monitor import CandidateMonitor
+
+            monitor = CandidateMonitor(sam.segment, record, mode)
+            env.candidate_monitor = monitor
+            record({"event": "candidate_monitor_enabled", "mode": mode})
+        if candidate_arm is not None:
+            from .candidate_monitor import CombinedIntervention, GraspIntervention, PlacementIntervention
+
+            monitor_class = {"grasp_only": GraspIntervention, "placement_only": PlacementIntervention,
+                             "combined": CombinedIntervention}[candidate_arm]
+            monitor = monitor_class(sam.segment, record)
+            env.candidate_monitor = monitor
+            record({"event": "candidate_policy_enabled", "arm": candidate_arm})
+            if candidate_arm == "combined":
+                record({"event": "candidate_combined_features", "grasp": True, "placement": True,
+                        "selective_vla_chunk_recovery": True,
+                        "placement_reference": "live_verified_opening_surface"})
         memory = MemoryManager(root=out_dir / '_memory', memory_access='read_only')
         model = Pro2Pi05Client(HttpRpcClient(vla_endpoint), remote, record)
-        sam = Sam3Client(HttpRpcClient(sam3_endpoint))
         _, toolkit = build_robot(env, out_dir, memory=memory, model=model, sam3_client=sam)
         if guard:
             assert len(guard.checks) == len(guard.proof['actions']) + 1
@@ -102,13 +138,25 @@ def boot(cell, out_dir, *, rpent_root=None, vla_endpoint, sam3_endpoint):
     def observed_execute(name, arguments):
         before = remote.next_step_index
         record({'event': 'primitive_start', 'name': name, 'arguments': arguments, 'step': before})
+        active = monitor if candidate_arm is not None else None
+        if active is not None:
+            active.primitive = name
         try:
-            return execute(name, arguments)
+            result = execute(name, arguments)
+            if active is not None:
+                return active.inspect_tool_result(name, result, remote.next_step_index)
+            return result
         finally:
+            if active is not None:
+                active.primitive = None
             record({'event': 'primitive_end', 'name': name, 'step': remote.next_step_index})
 
     def close_episode():
         try:
+            if monitor is not None:
+                record({"event": "candidate_monitor_summary", "mode": mode or candidate_arm,
+                        "grasp_segment_calls": monitor.grasp.segment_calls,
+                        "basket_segment_calls": monitor.basket_segment_calls})
             if env.terminated or env.truncated:
                 record({'event': 'official_outcome', **remote.result()})
             else:

@@ -1,0 +1,15 @@
+{
+  "developer_contents": [
+    "1f2380051b0cb84603f82f2a6f963036d5f1b874186030f4daecbc658274096c"
+  ],
+  "developer_messages": 1,
+  "guide_sha256": "ca25a5c970a428e0b46299185fa8eb5a99a8ef08211ca1bd7242c0e93bffda65",
+  "guide_index": 1,
+  "guide_standalone": true,
+  "image_digests": [
+    "a59bb8f57135f71f6bd071ece67b713c628e33e0613ac0ebbe356d8b8fd6622e",
+    "8f5f685c07fa12b337ea9e0797aabaebd478b2ae0fc43c9da907bb131118c587"
+  ],
+  "original_images": 2,
+  "matching_virtual_paths": true
+}

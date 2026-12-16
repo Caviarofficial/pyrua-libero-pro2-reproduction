@@ -7,3 +7,7 @@ Spatial、Object、Goal、Long 共 1,688 个官方变体，每变体 4 组 seed 
 - [全量清单](handoff/pro2-full-20261213/全清单6752.json) · [held-out 清单](handoff/pro2-full-20261213/held-out清单1356.json)
 
 仓库包含评测代码、独立桥接、清单、已验收证据、冻结源码和核对记录。当前 39 行具备无模型证据，其余行按扰动机制补齐验收后释放。GPU 环境、权重与目标机 Codex 登录按换机说明配置。
+
+## TP 第三阶段交接
+
+第三阶段的 68 槽启动入口、依赖安装和逐槽配置见 [TP 第三阶段交接说明](handoff/tp-stage3/README.md)。

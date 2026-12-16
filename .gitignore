@@ -6,3 +6,7 @@ results/
 qualify-*/
 auth.json
 .env
+
+# Local TP stage 3 environment and outputs
+/.runtime-tp68/
+/outputs-tp68/

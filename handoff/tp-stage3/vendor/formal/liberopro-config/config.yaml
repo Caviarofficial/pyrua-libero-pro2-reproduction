@@ -1,0 +1,5 @@
+assets: /media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/vendor/src/LIBERO-PRO-d1e11fb181b8544487d27742c0caa3a4d46452ad/liberopro/liberopro/./assets
+bddl_files: /media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/vendor/src/LIBERO-PRO-d1e11fb181b8544487d27742c0caa3a4d46452ad/liberopro/liberopro/./bddl_files
+benchmark_root: /media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/vendor/src/LIBERO-PRO-d1e11fb181b8544487d27742c0caa3a4d46452ad/liberopro/liberopro
+datasets: /media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/vendor/src/LIBERO-PRO-d1e11fb181b8544487d27742c0caa3a4d46452ad/liberopro/liberopro/../datasets
+init_states: /media/caviar/CB11C1184414F5E2/agentic robot/rpent-reproduction/vendor/src/LIBERO-PRO-d1e11fb181b8544487d27742c0caa3a4d46452ad/liberopro/liberopro/./init_files

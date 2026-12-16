@@ -1,0 +1,1237 @@
+{
+  "stage": "confirm",
+  "sources": {
+    "slots.csv": "587f6b18e7516817fbcfd0bb1dd155a2e4c3fca263d6fef67baa9b942ba5398d",
+    "confirm.csv": "111bdf358b9888f632b96eeeea2914ee690405b0c5cc1ec34e82106423534120",
+    "扩大确认排程-提案.csv": "12c83c85ba163b685ae31ecdd724e4307fb937a978a04b1f737afa73609b1f53"
+  },
+  "jobs": [
+    {
+      "id": "0129-K",
+      "block": 65,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/1/143/1/BASE",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0131-K",
+      "block": 66,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/1/143/1/D10",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0134-K",
+      "block": 67,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/8/143/1/D18",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D18",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+        "plan": "0f863cb96e5baacafac7b191b8a05ee171368ae3e53399b97cff188ec7e10262"
+      }
+    },
+    {
+      "id": "0135-K",
+      "block": 68,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/6/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "6",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "47421885e214c74f6ae42d483e95f8dacc6e49064f833898cc33c1cf38de3452",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0137-K",
+      "block": 69,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/6/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "6",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "47421885e214c74f6ae42d483e95f8dacc6e49064f833898cc33c1cf38de3452",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0140-K",
+      "block": 70,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/7/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "7",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "5ecd416b297d2d66bfa9fc39a20e9e694ec9b95a4c108acdddc9e73d92e1ca5c",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0142-K",
+      "block": 71,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/0/143/1/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "0",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "464d2be867e52526ee4252aba6615b138ccba5135ac7a16e432b59567f6ac8b3",
+        "plan": "06d511b5692ed7b24f1bf84a0b395fa272aedc27c856bbc2c8163e065ef8b3e9"
+      }
+    },
+    {
+      "id": "0143-K",
+      "block": 72,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/1/142/0/D02",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D02",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+        "plan": "cc47adc4c80e2b2f1e4fc3464193a0e55ac678dfe6f9d17cbf877038824421fc"
+      }
+    },
+    {
+      "id": "0146-K",
+      "block": 73,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/142/0/D14",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D14",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "89abee7a1ec3620e60bd5a7b0f813bfe88cb543bc89cfce80c5faa385b7b6ccd"
+      }
+    },
+    {
+      "id": "0147-K",
+      "block": 74,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/2/142/0/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "2",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "187487b877eb4a2cd86ac4c6f6abb71f81b4d7f5ba202a87a024e17cad25e553",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0149-K",
+      "block": 75,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_spatial/8/142/0/D07",
+        "stage": "held36",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0152-K",
+      "block": 76,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/2/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "2",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "187487b877eb4a2cd86ac4c6f6abb71f81b4d7f5ba202a87a024e17cad25e553",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0154-K",
+      "block": 77,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/9/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "9",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "77c1768005b4557964d480292ee2d296c789517630cc1f0cebe940630a1d730f",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0156-K",
+      "block": 78,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/143/1/BASE",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0158-K",
+      "block": 79,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_goal/6/142/0/D14",
+        "stage": "extra24",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D14",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+        "plan": "89abee7a1ec3620e60bd5a7b0f813bfe88cb543bc89cfce80c5faa385b7b6ccd"
+      }
+    },
+    {
+      "id": "0159-K",
+      "block": 80,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/8/142/0/D18",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D18",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "f4cd6b2f4ba15bc2187120fa6e1b9aa4def9f7de57d6fcbea9a8322aa81d7186"
+      }
+    },
+    {
+      "id": "0162-K",
+      "block": 81,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_goal/6/143/1/S11",
+        "stage": "extra24",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "S11",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "6469548c814765ced583267f2ae680926129bd213c34ec59bcafce532b52f9d3",
+        "plan": "082682d0194ebf39f1a103126aa8ffd992d0aaa3158fa5d4bcf73a9d757cf238"
+      }
+    },
+    {
+      "id": "0164-K",
+      "block": 82,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_goal/6/143/1/D14",
+        "stage": "extra24",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D14",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+        "plan": "78fa206d2145c0e638971cef5467539161515f83da34cb7c034b12993b7dc2f6"
+      }
+    },
+    {
+      "id": "0165-K",
+      "block": 83,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_spatial/8/142/0/D14",
+        "stage": "extra24",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D14",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+        "plan": "89abee7a1ec3620e60bd5a7b0f813bfe88cb543bc89cfce80c5faa385b7b6ccd"
+      }
+    },
+    {
+      "id": "0167-K",
+      "block": 84,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/7/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "7",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "1fa13a3531a3c5464be5520c9005d4d4a6b6c99600427e6196e5c4c6799b69e5",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0169-K",
+      "block": 85,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/3/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "3",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "48e8f4ecc6d9911877190e2531e2cb09c3dd2bb47afa7c003e67fd9d6c6ee45a",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0171-K",
+      "block": 86,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_spatial/0/143/1/BASE",
+        "stage": "held36",
+        "suite": "libero_spatial",
+        "task_id": "0",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "0af5b0cd3defb06edbde77ffd76543a53061e600f92baef5cba9c50e812d99f5",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0174-K",
+      "block": 87,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/1/143/1/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "dc6747513e220b2ed555f13e951cf40413b03856901111dffe9bada95acd4431",
+        "plan": "06d511b5692ed7b24f1bf84a0b395fa272aedc27c856bbc2c8163e065ef8b3e9"
+      }
+    },
+    {
+      "id": "0176-K",
+      "block": 88,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/6/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "42501f43fce57162cb0ca58b6c71b9e69c0795e37fa744111dc937351fe5f594",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0178-K",
+      "block": 89,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/2/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "2",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "e016b29ac2a55d208c56032d4c517a85c6ac7701cadbe0d7502b64d09a96ad9b",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0180-K",
+      "block": 90,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/1/142/0/D18",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D18",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "172f2b3622a8e0db75ce05624ce43989beba27017010f2426c0c6c52c19eb424",
+        "plan": "d5b6d1e78e3316141b578a73952bb7229156b020a9c062633da3cf053a4e234e"
+      }
+    },
+    {
+      "id": "0182-K",
+      "block": 91,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/6/142/0/BASE",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0183-K",
+      "block": 92,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/1/142/0/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "1",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "e3dde332d5554363ec9df7adb1d3bcef713e21eeb8573aab7dafb5b53a639dc1",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0186-K",
+      "block": 93,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_spatial/8/142/0/S11",
+        "stage": "extra24",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "S11",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "c5904b1e78094f0f6deefa710de49fb731767e3d0c97526590cd8824d95aecc2",
+        "plan": "9279c427ab037073588382aa4a6ec46da26a0d320e5fde8cbfecb05b539f8c88"
+      }
+    },
+    {
+      "id": "0188-K",
+      "block": 94,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/8/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "1af75ba24ad2bc6d6dce271e66e830b5677f6e3b91d5755dd531991076ea540c",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0189-K",
+      "block": 95,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/5/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "5",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "f5c83b0b98d5c84648dcf2edf3a2e1897843b1fa882d22e00d21e3ed8b4a61b7",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0192-K",
+      "block": 96,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/0/142/0/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "0",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "29dffa0afc6ac97a25a8d3965241da46a1533b7869aa86083f04246f0c4c5cc8",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0194-K",
+      "block": 97,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/8/143/1/BASE",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0195-K",
+      "block": 98,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/6/142/0/D07",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "f81aa06edaf04f0688df34d5ce59e0925fec8e2f0a7f950b93bc27b85837ebf9",
+        "plan": "c682bf15259c85e9c51df7cd694e65c67e4ca23c14369c22e2ae54ccc764d5f3"
+      }
+    },
+    {
+      "id": "0197-K",
+      "block": 99,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/1/143/1/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "dc6747513e220b2ed555f13e951cf40413b03856901111dffe9bada95acd4431",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0200-K",
+      "block": 100,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_spatial/8/142/0/D01",
+        "stage": "extra24",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D01",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+        "plan": "8d4082fe55b87ac0faa1ab24a4756cf64a9a6ba5f27fdd975d8f87827886c457"
+      }
+    },
+    {
+      "id": "0202-K",
+      "block": 101,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/142/0/S11",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "S11",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "7409f60f33ff90979cf73886789caf2b6aa538ff2e34368be0a0f1693dd29406",
+        "plan": "f682a506dfa1afc99311a093a929c01bbb99487c77013ca80b57f5b508a8e5bc"
+      }
+    },
+    {
+      "id": "0204-K",
+      "block": 102,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/6/143/1/BASE",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0206-K",
+      "block": 103,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_spatial/8/143/1/D14",
+        "stage": "extra24",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D14",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "6afab8886e522b70f6ae4f0983cc9fb01e8afdc5e225458f4b2a6b8250afd604",
+        "plan": "78fa206d2145c0e638971cef5467539161515f83da34cb7c034b12993b7dc2f6"
+      }
+    },
+    {
+      "id": "0207-K",
+      "block": 104,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/8/143/1/D07",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+        "plan": "46e5b37c606cd081740c3f458c40c653ed477e0b95024b1d79c0ea2d466ab9d5"
+      }
+    },
+    {
+      "id": "0210-K",
+      "block": 105,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_spatial/0/142/0/D07",
+        "stage": "held36",
+        "suite": "libero_spatial",
+        "task_id": "0",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "aeb6dc3368c7a776f44e9a21d5db8db5a5ffbe8fc821006d40f6f3ae9b12093e",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0212-K",
+      "block": 106,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/8/143/1/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "80a2aa8a46a3a6dd58a463699057204ad4bf2ec8a7aa71b5a221aa01e1030604",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0214-K",
+      "block": 107,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/4/143/1/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "4",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "9430de6ce67fe3e9eecb6858615636e5f0762a9486d12379c88a9ff1e94cf620",
+        "plan": "06d511b5692ed7b24f1bf84a0b395fa272aedc27c856bbc2c8163e065ef8b3e9"
+      }
+    },
+    {
+      "id": "0215-K",
+      "block": 108,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/142/0/D01",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D01",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "0b1bbeaa9472bddd3f7a59b11d5c88079bdecf2fc8470b51d4cba91f2273aeb1"
+      }
+    },
+    {
+      "id": "0218-K",
+      "block": 109,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/4/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "4",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "9430de6ce67fe3e9eecb6858615636e5f0762a9486d12379c88a9ff1e94cf620",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0219-K",
+      "block": 110,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/6/143/1/D10",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0222-K",
+      "block": 111,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/2/143/1/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "2",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "e016b29ac2a55d208c56032d4c517a85c6ac7701cadbe0d7502b64d09a96ad9b",
+        "plan": "06d511b5692ed7b24f1bf84a0b395fa272aedc27c856bbc2c8163e065ef8b3e9"
+      }
+    },
+    {
+      "id": "0223-K",
+      "block": 112,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/1/143/1/D07",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+        "plan": "46e5b37c606cd081740c3f458c40c653ed477e0b95024b1d79c0ea2d466ab9d5"
+      }
+    },
+    {
+      "id": "0226-K",
+      "block": 113,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/3/142/0/D10",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "3",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "24b785d04b53654e38c5a5f633233ace059c0bae697b9ff913db2ecebeeed2ef",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0227-K",
+      "block": 114,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/5/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "5",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "3834462d7a7cd09746869380f14fb95f325d37486c6d2a9de0647b1447cc53b1",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0230-K",
+      "block": 115,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/8/143/1/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "80a2aa8a46a3a6dd58a463699057204ad4bf2ec8a7aa71b5a221aa01e1030604",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0231-K",
+      "block": 116,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/6/143/1/D07",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D07",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+        "plan": "46e5b37c606cd081740c3f458c40c653ed477e0b95024b1d79c0ea2d466ab9d5"
+      }
+    },
+    {
+      "id": "0233-K",
+      "block": 117,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/8/142/0/D10",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0236-K",
+      "block": 118,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/1/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "1",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "e3dde332d5554363ec9df7adb1d3bcef713e21eeb8573aab7dafb5b53a639dc1",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0238-K",
+      "block": 119,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/143/1/D01",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D01",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "701629f04b09b99215f5979027a533373750fb08b49b0bc20d005abf67a2486a",
+        "plan": "d1579a107502700313bb516fa339ea7c9fec1bbea2a9f9ae84e104bb63b2a9f5"
+      }
+    },
+    {
+      "id": "0239-K",
+      "block": 120,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/0/142/0/BASE",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "0",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "29dffa0afc6ac97a25a8d3965241da46a1533b7869aa86083f04246f0c4c5cc8",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0241-K",
+      "block": 121,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/1/143/1/BASE",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0243-K",
+      "block": 122,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/3/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "3",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "48e8f4ecc6d9911877190e2531e2cb09c3dd2bb47afa7c003e67fd9d6c6ee45a",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0246-K",
+      "block": 123,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/4/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "4",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "2628d1dd221ec641a44e9ae421c401293c0ff0dde9a843360760c9d9148aab44",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0247-K",
+      "block": 124,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/8/142/0/BASE",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0250-K",
+      "block": 125,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/8/142/0/D07",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "1af75ba24ad2bc6d6dce271e66e830b5677f6e3b91d5755dd531991076ea540c",
+        "plan": "73f55a58d65794280d086573821bf3292194a57560916d206ca7ca3440c1894e"
+      }
+    },
+    {
+      "id": "0252-K",
+      "block": 126,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_object/8/142/0/D07",
+        "stage": "held36",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D07",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "c682bf15259c85e9c51df7cd694e65c67e4ca23c14369c22e2ae54ccc764d5f3"
+      }
+    },
+    {
+      "id": "0253-K",
+      "block": 127,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_goal/6/143/1/BASE",
+        "stage": "extra24",
+        "suite": "libero_goal",
+        "task_id": "6",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "BASE",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "d928f4d4d77603b67d486024e43a3d4f363c6442a62596855554d0822487b1f0",
+        "plan": "04ec1f9c121a1cac208d7e585197845ade1dabd49ec68163df526ea3059e6867"
+      }
+    },
+    {
+      "id": "0255-K",
+      "block": 128,
+      "arm": "K",
+      "slot": {
+        "slot": "held36/libero_goal/3/143/1/D10",
+        "stage": "held36",
+        "suite": "libero_goal",
+        "task_id": "3",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D10",
+        "max_steps": "300",
+        "limit": "40",
+        "initial": "740ac51cc0c228ba98b1bbfe5537fbe6a327e916ee12833063f60d76ca30f67c",
+        "plan": "7373b256152d212197e81c3ade5aa7097b3a8ee48bfe6820f907e5b032ed130c"
+      }
+    },
+    {
+      "id": "0258-K",
+      "block": 129,
+      "arm": "K",
+      "slot": {
+        "slot": "long60/libero_10/9/142/0/D10",
+        "stage": "long60",
+        "suite": "libero_10",
+        "task_id": "9",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "D10",
+        "max_steps": "520",
+        "limit": "40",
+        "initial": "77c1768005b4557964d480292ee2d296c789517630cc1f0cebe940630a1d730f",
+        "plan": "ce60256e54bc0876ce839beda24ffd9f38eb091fb7c496d0967616d46bf0805d"
+      }
+    },
+    {
+      "id": "0259-K",
+      "block": 130,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_spatial/8/142/0/BASE",
+        "stage": "extra24",
+        "suite": "libero_spatial",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "220",
+        "limit": "40",
+        "initial": "ceab240f492f51526ee7c82cd6250b4cb0031d9369cfac0af3485e04c8605851",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    },
+    {
+      "id": "0262-K",
+      "block": 131,
+      "arm": "K",
+      "slot": {
+        "slot": "recovery12/libero_object/1/143/1/D02",
+        "stage": "recovery12",
+        "suite": "libero_object",
+        "task_id": "1",
+        "seed": "143",
+        "init_state_id": "1",
+        "variant": "D02",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "9973bf04ed06c3cbae57efb8f2151963fb6a36787109ec92f976bdc1cdf6d321",
+        "plan": "3dfeba967e9d0eea456a628fb0c0f9229a6d694ad35bc56091041849fd17086a"
+      }
+    },
+    {
+      "id": "0264-K",
+      "block": 132,
+      "arm": "K",
+      "slot": {
+        "slot": "extra24/libero_object/8/142/0/BASE",
+        "stage": "extra24",
+        "suite": "libero_object",
+        "task_id": "8",
+        "seed": "142",
+        "init_state_id": "0",
+        "variant": "BASE",
+        "max_steps": "280",
+        "limit": "40",
+        "initial": "be5ba2f5143844bfc657150574b1177f2afcef0d7616f09d242d108fe4cbc549",
+        "plan": "a2ed26a90a5050be1ec3b762eedfa509c2a7a22896fc530130cde9ef432912b5"
+      }
+    }
+  ],
+  "planned_episodes": 68,
+  "planned_request_ceiling": 2720,
+  "confirm_milestone": "stage3-tp-last68"
+}

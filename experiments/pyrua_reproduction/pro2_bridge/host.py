@@ -8,6 +8,16 @@ def build_robot(env, output_dir, *, memory, model=None, sam3_client=None):
     from rpent.dashboard.events import NullDashboardEventSink
 
     class OfficialSuccessToolkit(LiberoToolkit):
+        def execute_tool(self, name, input_dict):
+            barrier = env.action_barrier
+            if barrier is None:
+                return super().execute_tool(name, input_dict)
+            barrier.primitive = name
+            try:
+                return super().execute_tool(name, input_dict)
+            finally:
+                barrier.primitive = None
+
         def solved(self):
             return env.success
 

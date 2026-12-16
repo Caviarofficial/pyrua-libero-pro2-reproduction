@@ -1,0 +1,350 @@
+{
+  "source_allocation": "original frozen development order",
+  "rows": [
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_spatial_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_goal_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 0,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 0,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "A"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 1,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "B"
+    },
+    {
+      "split": "development",
+      "suite": "libero_10_swap",
+      "task": 2,
+      "seed": 2,
+      "arm": "A"
+    }
+  ],
+  "acceptance": {
+    "suite": "libero_spatial_swap",
+    "task": 7,
+    "seed": 2,
+    "arms": [
+      "A",
+      "B"
+    ]
+  }
+}

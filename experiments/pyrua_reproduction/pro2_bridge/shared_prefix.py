@@ -58,7 +58,8 @@ class PrefixGuard:
         point, pictures = summarize(reply)
         expected = self.proof['cases'][self.case][step]
         assert expected == point, (self.case, step, 'simulation state or sensor packet differs')
-        tag = 'BASE' if step <= TRIGGER else self.case
+        trigger = self.proof['official_trigger_step']
+        tag = 'BASE' if step <= trigger else self.case
         self.checks.append(compare_images(
             {k: self.pictures[f'{tag}:{step}:{k}'] for k in pictures}, pictures,
         ))

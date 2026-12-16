@@ -1,0 +1,308 @@
+{
+  "stage": "ablation",
+  "runtime_locked": true,
+  "factorial_comparisons": {
+    "all_blocks_completed": true,
+    "complete_blocks": 8,
+    "candidate_screen": {
+      "P": {
+        "versus_R": {
+          "control": "R",
+          "candidate": "P",
+          "complete_pairs": 8,
+          "flips": {
+            "1\u21921": 3,
+            "0\u21920": 2,
+            "1\u21920": 2,
+            "0\u21921": 1
+          },
+          "candidate_minus_control_microdollars_per_slot": [
+            [
+              "extra24/libero_object/8/142/0/BASE",
+              -30775
+            ],
+            [
+              "held36/libero_goal/3/142/0/D10",
+              -31465
+            ],
+            [
+              "held36/libero_goal/6/143/1/BASE",
+              61545
+            ],
+            [
+              "held36/libero_object/1/143/1/D10",
+              -13512
+            ],
+            [
+              "held36/libero_spatial/0/142/0/D07",
+              115013
+            ],
+            [
+              "held36/libero_spatial/8/143/1/BASE",
+              45682
+            ],
+            [
+              "long60/libero_10/0/142/0/BASE",
+              -167027
+            ],
+            [
+              "long60/libero_10/1/143/1/D07",
+              -63613
+            ]
+          ],
+          "control_successes": 5,
+          "candidate_successes": 4,
+          "control_usd_per_success": 0.604603,
+          "candidate_usd_per_success": 0.73471575,
+          "control_calls_per_success": 9.2,
+          "candidate_calls_per_success": 12.5,
+          "control_active_usd_per_success": 0.604603,
+          "candidate_active_usd_per_success": 0.73471575,
+          "control_active_calls_per_success": 9.2,
+          "candidate_active_calls_per_success": 12.5,
+          "first_request_cache_delta_tokens_observed": 30208,
+          "first_request_usage_pairs": 8
+        },
+        "all_registered_blocks_finished": true,
+        "observed_success_count_not_lower": false,
+        "observed_success_to_failure": 2,
+        "total_cost_reduction_at_least_5_percent": false,
+        "active_cost_decreased": false,
+        "active_calls_not_increased": false,
+        "prefix_attribution_review_required": true
+      },
+      "T": {
+        "versus_R": {
+          "control": "R",
+          "candidate": "T",
+          "complete_pairs": 8,
+          "flips": {
+            "1\u21921": 4,
+            "0\u21920": 2,
+            "1\u21920": 1,
+            "0\u21921": 1
+          },
+          "candidate_minus_control_microdollars_per_slot": [
+            [
+              "extra24/libero_object/8/142/0/BASE",
+              -57314
+            ],
+            [
+              "held36/libero_goal/3/142/0/D10",
+              29048
+            ],
+            [
+              "held36/libero_goal/6/143/1/BASE",
+              132622
+            ],
+            [
+              "held36/libero_object/1/143/1/D10",
+              -120913
+            ],
+            [
+              "held36/libero_spatial/0/142/0/D07",
+              -62904
+            ],
+            [
+              "held36/libero_spatial/8/143/1/BASE",
+              -93181
+            ],
+            [
+              "long60/libero_10/0/142/0/BASE",
+              -13016
+            ],
+            [
+              "long60/libero_10/1/143/1/D07",
+              -82625
+            ]
+          ],
+          "control_successes": 5,
+          "candidate_successes": 5,
+          "control_usd_per_success": 0.604603,
+          "candidate_usd_per_success": 0.5509464000000001,
+          "control_calls_per_success": 9.2,
+          "candidate_calls_per_success": 9.8,
+          "control_active_usd_per_success": 0.604603,
+          "candidate_active_usd_per_success": 0.5509464000000001,
+          "control_active_calls_per_success": 9.2,
+          "candidate_active_calls_per_success": 9.8,
+          "first_request_cache_delta_tokens_observed": -57344,
+          "first_request_usage_pairs": 8
+        },
+        "all_registered_blocks_finished": true,
+        "observed_success_count_not_lower": true,
+        "observed_success_to_failure": 1,
+        "total_cost_reduction_at_least_5_percent": true,
+        "active_cost_decreased": true,
+        "active_calls_not_increased": false,
+        "prefix_attribution_review_required": false
+      },
+      "TP": {
+        "versus_R": {
+          "control": "R",
+          "candidate": "TP",
+          "complete_pairs": 8,
+          "flips": {
+            "1\u21921": 5,
+            "0\u21920": 2,
+            "0\u21921": 1
+          },
+          "candidate_minus_control_microdollars_per_slot": [
+            [
+              "extra24/libero_object/8/142/0/BASE",
+              -125228
+            ],
+            [
+              "held36/libero_goal/3/142/0/D10",
+              12232
+            ],
+            [
+              "held36/libero_goal/6/143/1/BASE",
+              1487
+            ],
+            [
+              "held36/libero_object/1/143/1/D10",
+              -68026
+            ],
+            [
+              "held36/libero_spatial/0/142/0/D07",
+              -37806
+            ],
+            [
+              "held36/libero_spatial/8/143/1/BASE",
+              -64646
+            ],
+            [
+              "long60/libero_10/0/142/0/BASE",
+              -104276
+            ],
+            [
+              "long60/libero_10/1/143/1/D07",
+              -115614
+            ]
+          ],
+          "control_successes": 5,
+          "candidate_successes": 6,
+          "control_usd_per_success": 0.604603,
+          "candidate_usd_per_success": 0.4201896666666667,
+          "control_calls_per_success": 9.2,
+          "candidate_calls_per_success": 7.5,
+          "control_active_usd_per_success": 0.604603,
+          "candidate_active_usd_per_success": 0.4201896666666667,
+          "control_active_calls_per_success": 9.2,
+          "candidate_active_calls_per_success": 7.5,
+          "first_request_cache_delta_tokens_observed": -53376,
+          "first_request_usage_pairs": 8
+        },
+        "all_registered_blocks_finished": true,
+        "observed_success_count_not_lower": true,
+        "observed_success_to_failure": 0,
+        "total_cost_reduction_at_least_5_percent": true,
+        "active_cost_decreased": true,
+        "active_calls_not_increased": true,
+        "prefix_attribution_review_required": true
+      }
+    }
+  },
+  "attempts": [
+    {
+      "slot": "long60/libero_10/0/142/0/BASE"
+    },
+    {
+      "slot": "long60/libero_10/0/142/0/BASE"
+    },
+    {
+      "slot": "long60/libero_10/0/142/0/BASE"
+    },
+    {
+      "slot": "long60/libero_10/0/142/0/BASE"
+    },
+    {
+      "slot": "long60/libero_10/1/143/1/D07"
+    },
+    {
+      "slot": "long60/libero_10/1/143/1/D07"
+    },
+    {
+      "slot": "long60/libero_10/1/143/1/D07"
+    },
+    {
+      "slot": "long60/libero_10/1/143/1/D07"
+    },
+    {
+      "slot": "held36/libero_spatial/8/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_spatial/8/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_spatial/8/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_spatial/8/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_object/1/143/1/D10"
+    },
+    {
+      "slot": "held36/libero_object/1/143/1/D10"
+    },
+    {
+      "slot": "held36/libero_object/1/143/1/D10"
+    },
+    {
+      "slot": "held36/libero_object/1/143/1/D10"
+    },
+    {
+      "slot": "held36/libero_spatial/0/142/0/D07"
+    },
+    {
+      "slot": "held36/libero_spatial/0/142/0/D07"
+    },
+    {
+      "slot": "held36/libero_spatial/0/142/0/D07"
+    },
+    {
+      "slot": "held36/libero_spatial/0/142/0/D07"
+    },
+    {
+      "slot": "held36/libero_spatial/0/142/0/D07"
+    },
+    {
+      "slot": "held36/libero_goal/6/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_goal/6/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_goal/6/143/1/BASE"
+    },
+    {
+      "slot": "held36/libero_goal/6/143/1/BASE"
+    },
+    {
+      "slot": "extra24/libero_object/8/142/0/BASE"
+    },
+    {
+      "slot": "extra24/libero_object/8/142/0/BASE"
+    },
+    {
+      "slot": "extra24/libero_object/8/142/0/BASE"
+    },
+    {
+      "slot": "extra24/libero_object/8/142/0/BASE"
+    },
+    {
+      "slot": "held36/libero_goal/3/142/0/D10"
+    },
+    {
+      "slot": "held36/libero_goal/3/142/0/D10"
+    },
+    {
+      "slot": "held36/libero_goal/3/142/0/D10"
+    },
+    {
+      "slot": "held36/libero_goal/3/142/0/D10"
+    }
+  ]
+}

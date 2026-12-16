@@ -1,0 +1,9 @@
+block,slot,sequence
+1,long60/libero_10/0/142/0/BASE,"P,TP,T,R"
+2,long60/libero_10/1/143/1/D07,"TP,R,P,T"
+3,held36/libero_spatial/8/143/1/BASE,"R,T,TP,P"
+4,held36/libero_object/1/143/1/D10,"R,T,TP,P"
+5,held36/libero_spatial/0/142/0/D07,"TP,R,P,T"
+6,held36/libero_goal/6/143/1/BASE,"T,P,R,TP"
+7,extra24/libero_object/8/142/0/BASE,"T,P,R,TP"
+8,held36/libero_goal/3/142/0/D10,"P,TP,T,R"

@@ -7,10 +7,12 @@ ALIASES = {'agentview': 'agentview', 'wrist': 'wrist', 'robot0_eye_in_hand': 'wr
 
 
 class LiberoEnv:
-    def __init__(self, remote, *, native_policy_inputs=False, prefix_actions=(), **spec):
+    def __init__(self, remote, *, native_policy_inputs=False, prefix_actions=(), action_barrier=None, candidate_monitor=None, **spec):
         self.remote, self.spec = remote, spec
         self.native_policy_inputs = native_policy_inputs
         self.prefix_actions = prefix_actions
+        self.action_barrier = action_barrier
+        self.candidate_monitor = candidate_monitor
         self.prefix_frames = []
         self.return_all_frames = True
         self.observation = None
@@ -34,16 +36,33 @@ class LiberoEnv:
         action = np.asarray(action, dtype=np.float32).reshape(-1)
         if action.shape != (7,) or not np.isfinite(action).all():
             raise ValueError('Expected a finite seven-dimensional action')
+        if self.candidate_monitor is not None:
+            self.candidate_monitor.before_action(self.observation, action, self.remote.next_step_index)
+        if self.action_barrier is not None:
+            self.action_barrier.check(self.observation, action, self.remote.next_step_index)
         self.observation, reward, self.terminated, self.truncated, info = self.remote.step(action)
+        if action[6] != 0:
+            self._last_gripper = float(action[6])
         self.success = bool(info['success'])
         self.language = info.get('language_instruction', self.language)
+        if self.candidate_monitor is not None and not (self.terminated or self.truncated):
+            self.candidate_monitor.after_action(self.observation, action, self.remote.next_step_index,
+                                                self.language)
         return self.policy_observation(), reward, self.terminated, self.truncated, {}
 
     def chunk_step(self, actions, *, return_all_frames=None):
         results = []
-        for action in actions:
+        monitor = self.candidate_monitor
+        freeze = getattr(monitor, "freeze", None)
+        for index, action in enumerate(actions):
+            if freeze is not None and freeze.paused:
+                results.extend(self._hold_frozen_vla(monitor, len(actions) - index))
+                break
             results.append(self.step(action))
             if self.terminated or self.truncated:
+                break
+            if freeze is not None and freeze.paused:
+                results.extend(self._hold_frozen_vla(monitor, len(actions) - index - 1))
                 break
         if not results:
             raise ValueError('Empty action chunk')
@@ -52,6 +71,24 @@ class LiberoEnv:
             return_all_frames = self.return_all_frames
         return (list(obs) if return_all_frames else obs[-1],
                 np.asarray(rewards), np.asarray(term), np.asarray(trunc), list(info))
+
+    def _hold_frozen_vla(self, monitor, discarded):
+        from .action_barrier import CandidateActionBlocked
+
+        if not hasattr(self, "_last_gripper"):
+            raise CandidateActionBlocked("Frozen dual views before any safe hold command.")
+        # Preserve the last jaw command and never resume the old VLA chunk.
+        hold = [0., 0., 0., 0., 0., 0., self._last_gripper]
+        start = self.remote.next_step_index
+        results = []
+        for _ in range(24):
+            results.append(self.step(hold))
+            if self.terminated or self.truncated or not monitor.freeze.paused:
+                break
+        monitor.record(dict(event="candidate_vla_chunk_discarded", step=start, discarded=discarded,
+                            hold_steps=self.remote.next_step_index-start,
+                            both_views_recovered=not monitor.freeze.paused))
+        return results
 
     def policy_observation(self):
         obs = self.observation
