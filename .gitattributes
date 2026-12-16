@@ -1,0 +1,4 @@
+# Byte-exact source checks in the portable runner include upstream CRLF files.
+handoff/tp-stage3/vendor/** -text
+frozen-source/** -text
+reports/pyrua-pro2-plan/efficiency-v3/*.csv -text

@@ -24,10 +24,11 @@ CODEX_HOME=/tmp/pyrua-execution-codex-home "$runtime/node/bin/node" \
   "$runtime/codex/node_modules/@openai/codex/bin/codex.js" login
 
 bash "$kit/launch.sh" check "$runtime" "$out"
+bash "$kit/launch.sh" smoke "$runtime" "$out"
 bash "$kit/launch.sh" run "$runtime" "$out"
 ```
 
-`check` 校验 1,043 个冻结输入和正式清单、检查模型模块导入及 CUDA，并用官方 HTTP 服务复查首槽和目录扰动槽的初态与双分辨率。它不调用上游模型。正式每回合在规划器启动前另核对本槽初态和扰动计划。需要断开终端时，可用 tmux 运行上述 run 命令。
+`check` 校验 1,043 个冻结输入和正式清单、检查模型模块导入及 CUDA，并用官方 HTTP 服务复查首槽和目录扰动槽的初态与双分辨率。它不调用上游模型。可选的 smoke 用本地模拟模型响应核对冻结 CLI 和终局回执。正式每回合在规划器启动前另核对本槽初态和扰动计划。需要断开终端时，可用 tmux 运行上述 run 命令。
 
 ## 复用现成环境
 

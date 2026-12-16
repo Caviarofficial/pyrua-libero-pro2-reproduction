@@ -3,11 +3,11 @@ set -euo pipefail
 kit="$(cd "$(dirname "$0")" && pwd)"
 repo="$(cd "$kit/../.." && pwd)"
 cd "$repo"
-mode="${1:?Usage: launch.sh list | check RUNTIME OUTPUT | run RUNTIME OUTPUT}"
+mode="${1:?Usage: launch.sh list | check RUNTIME OUTPUT | smoke RUNTIME OUTPUT | run RUNTIME OUTPUT}"
 if [[ "$mode" == list ]]; then
     exec env PYTHONPATH="$repo" python3 "$kit/prepare.py" --list
 fi
-[[ "$mode" == check || "$mode" == run ]]
+[[ "$mode" == check || "$mode" == smoke || "$mode" == run ]]
 runtime="$(realpath "${2:?Provide a prepared runtime directory}")"
 out="$(realpath -m "${3:?Provide a dedicated output directory}")"
 [[ "$out" != "$runtime" && "$out" != "$repo" ]]
@@ -80,8 +80,14 @@ for ((tries=0;tries<60;tries++)); do
     sleep 1
 done
 test -s "$engine/health.json"
+proof="$repo/reports/pyrua-pro2-plan/efficiency-v3/pro2-prefix-wire-8-after/play/prefix-proof.json"
+if [[ "$mode" == smoke ]]; then
+    "$PYRUA_PYTHON" -m experiments.pyrua_reproduction.efficiency_v3.probe_play \
+        --server "$PYRUA_PRO2_URL" --output "$engine/scripted-tp" \
+        --codex "$CODEX_BIN" --prefix-proof "$proof"
+    exit
+fi
 "$PYRUA_PYTHON" -m experiments.pyrua_reproduction.efficiency_v3.confirm_reset     "$PYRUA_PRO2_URL" "$kit/stage3-plan.json" "$engine/reset-results.json"
 if [[ "$mode" == run ]]; then
-    proof="$repo/reports/pyrua-pro2-plan/efficiency-v3/pro2-prefix-wire-8-after/play/prefix-proof.json"
     "$PYRUA_PYTHON" -m experiments.pyrua_reproduction.efficiency_v3.supervisor         --plan "$kit/stage3-plan.json" --root "$out" --authorization "$out/scope.json"         --python "$PYRUA_PYTHON" --baseline-cli "$CODEX_BIN"         --selection "$runtime/tp-selection.json" --prefix-proof "$proof"
 fi
