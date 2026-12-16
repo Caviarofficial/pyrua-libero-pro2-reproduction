@@ -125,6 +125,13 @@ class PlayAdapter:
         argv = [*argv[:2], '-c', 'model_providers.study_guard.base_url=' + json.dumps(base_url), *argv[2:]]
         self.record({'event': 'candidate_planner_launch', 'terminal_enabled': self.terminal_enabled,
                      'mock_provider': self.mock})
+        # The frozen planner filters its environment. Pass only the wrapper's
+        # portable executable locations to the child that consumes them.
+        portable = {key: os.environ[key] for key in
+                    ('PYRUA_TP_NODE', 'PYRUA_TP_CODEX_ROOT', 'PYRUA_TP_CODEX_ENTRY')
+                    if key in os.environ}
+        if portable:
+            kwargs['env'] = {**env, **portable}
         child = subprocess.Popen(argv, *args, **kwargs)
         self.stack.callback(self._cleanup_child, child)
         return PlannerProcess(child, self.closure)

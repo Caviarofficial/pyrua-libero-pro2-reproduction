@@ -77,6 +77,8 @@ def main():
         '--setenv', 'CODEX_HOME', str(VIRTUAL / 'codex'), '--chdir', str(VIRTUAL / 'workspace'),
         '--', str(NODE), str(CLI), *argv,
     ]
+    for key in ('PYRUA_TP_NODE', 'PYRUA_TP_CODEX_ROOT', 'PYRUA_TP_CODEX_ENTRY'):
+        os.environ.pop(key, None)
     os.execv(cmd[0], cmd)
 
 

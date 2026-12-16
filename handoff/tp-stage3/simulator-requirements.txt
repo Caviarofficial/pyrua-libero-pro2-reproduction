@@ -2,7 +2,6 @@
 # Reference image: sha256:969cdf6bc1a3a9f50ce5529bfd7aab6e746d53f9b3d03333bbe793636ba4f933
 # Python: 3.8.10; pip: 24.3.1; setuptools: 75.3.4; wheel: 0.45.1.
 # The two editable source trees are installed separately with --no-deps.
---extra-index-url https://download.pytorch.org/whl/cpu
 
 absl-py==2.3.1
 antlr4-python3-runtime==4.9.3
@@ -114,8 +113,6 @@ termcolor==2.4.0
 thop==0.1.1.post2209072238
 tokenizers==0.12.1
 tomli==2.4.1
-torch==1.11.0+cpu
-torchvision==0.12.0+cpu
 tqdm==4.70.0
 traitlets==5.14.3
 transformers==4.21.1

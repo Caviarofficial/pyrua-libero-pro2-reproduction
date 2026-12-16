@@ -43,6 +43,8 @@ if [[ ! -f "$runtime/.model-deps-ready" ]]; then
 fi
 if [[ ! -x "$runtime/sim-env/bin/python" ]]; then uv venv --python 3.8 "$runtime/sim-env"; fi
 if [[ ! -f "$runtime/.sim-deps-ready" ]]; then
+    uv pip install --python "$runtime/sim-env/bin/python" --no-deps --index https://download.pytorch.org/whl/cpu \
+        'torch==1.11.0+cpu' 'torchvision==0.12.0+cpu'
     uv pip install --python "$runtime/sim-env/bin/python" --no-deps -r "$kit/simulator-requirements.txt"
     touch "$runtime/.sim-deps-ready"
 fi
